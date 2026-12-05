@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="36" viewBox="0 0 280 36">
+<defs>
+<clipPath id="controls-transport-c0"><rect x="0" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c1"><rect x="25" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c2"><rect x="50" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c3"><rect x="75" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c4"><rect x="100" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c5"><rect x="125" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c6"><rect x="150" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c7"><rect x="175" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c8"><rect x="200" y="0" width="22" height="18" /></clipPath>
+<clipPath id="controls-transport-c9"><rect x="224" y="0" width="22" height="18" /></clipPath>
+<clipPath id="controls-transport-c10"><rect x="248" y="0" width="22" height="16" /></clipPath>
+<clipPath id="controls-transport-c11"><rect x="0" y="20" width="22" height="16" /></clipPath>
+</defs>
+<!-- main normal button previous normal; main bar button previous normal; library normal button previous normal -->
+<g clip-path="url(#controls-transport-c0)"><g transform="translate(0 0)"><rect x="23" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="23" y="18" width="22" height="18" fill="#e05010" />
+<path d="M22 0h1v36h-1z" class="tone-0" fill="#000000" />
+<path d="M0 0h1v1h-1zM0 17h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M1 0h21v18h-21v-1h-1v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M0 18h1v1h-1z" fill="#a43809" />
+<path d="M1 18h21v18h-21v-1h-1v-16h1z" fill="#e05010" />
+<g><rect x="7" y="5" width="2" height="8" class="tone-898" fill="#e0e7ea" /><polygon points="15,5 15,13 10,9" class="tone-898" fill="#e0e7ea" /></g>
+</g></g>
+<!-- main normal button play normal; main bar button play normal; library normal button library-play normal -->
+<g clip-path="url(#controls-transport-c1)"><g transform="translate(2 0)"><rect x="23" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="46" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="23" y="18" width="22" height="18" fill="#e05010" />
+<rect x="46" y="18" width="22" height="18" fill="#e05010" />
+<path d="M22 0h1v36h-1zM45 0h1v36h-1z" class="tone-0" fill="#000000" />
+<path d="M1 0h21v18h-21v-1h-1v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M1 18h21v18h-21v-1h-1v-16h1z" fill="#e05010" />
+<g><polygon points="30,5 30,13 38,9" class="tone-898" fill="#e0e7ea" /></g>
+</g></g>
+<!-- main normal button pause normal; main bar button pause normal; library normal button pause normal -->
+<g clip-path="url(#controls-transport-c2)"><g transform="translate(4 0)"><rect x="23" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="46" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="69" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="23" y="18" width="22" height="18" fill="#e05010" />
+<rect x="46" y="18" width="22" height="18" fill="#e05010" />
+<rect x="69" y="18" width="22" height="18" fill="#e05010" />
+<path d="M45 0h1v36h-1zM68 0h1v36h-1z" class="tone-0" fill="#000000" />
+<rect x="53" y="5" width="3" height="8" class="tone-898" fill="#e0e7ea" />
+<rect x="58" y="5" width="3" height="8" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- main normal button stop normal; main bar button stop normal; library normal button stop normal -->
+<g clip-path="url(#controls-transport-c3)"><g transform="translate(6 0)"><rect x="46" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="69" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="46" y="18" width="22" height="18" fill="#e05010" />
+<rect x="69" y="18" width="22" height="18" fill="#e05010" />
+<path d="M68 0h1v36h-1zM91 0h1v36h-1z" class="tone-0" fill="#000000" />
+<path d="M92 0h20v1h1v17h-21z" class="tone-459" fill="#70777a" />
+<path d="M92 18h21v17h-1v1h-20z" fill="#e05010" />
+<rect x="76" y="5" width="8" height="8" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- main normal button previous pressed; main bar button previous pressed; library normal button previous pressed -->
+<g clip-path="url(#controls-transport-c4)"><g transform="translate(100 -18)"><rect x="23" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="23" y="18" width="22" height="18" fill="#e05010" />
+<path d="M22 0h1v36h-1z" class="tone-0" fill="#000000" />
+<path d="M0 17h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M1 0h21v18h-21v-1h-1v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M0 18h1v1h-1zM0 35h1v1h-1z" fill="#a43809" />
+<path d="M1 18h21v18h-21v-1h-1v-16h1z" fill="#e05010" />
+<g transform="translate(0 18)"><rect x="7" y="5" width="2" height="8" class="tone-0" fill="#000000" /><polygon points="15,5 15,13 10,9" class="tone-0" fill="#000000" /></g>
+</g></g>
+<!-- main normal button play pressed; main bar button play pressed; library normal button library-play pressed -->
+<g clip-path="url(#controls-transport-c5)"><g transform="translate(102 -18)"><rect x="23" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="46" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="23" y="18" width="22" height="18" fill="#e05010" />
+<rect x="46" y="18" width="22" height="18" fill="#e05010" />
+<path d="M22 0h1v36h-1zM45 0h1v36h-1z" class="tone-0" fill="#000000" />
+<path d="M1 0h21v18h-21v-1h-1v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M1 18h21v18h-21v-1h-1v-16h1z" fill="#e05010" />
+<g transform="translate(0 18)"><polygon points="30,5 30,13 38,9" class="tone-0" fill="#000000" /></g>
+</g></g>
+<!-- main normal button pause pressed; main bar button pause pressed; library normal button pause pressed -->
+<g clip-path="url(#controls-transport-c6)"><g transform="translate(104 -18)"><rect x="23" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="46" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="69" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="23" y="18" width="22" height="18" fill="#e05010" />
+<rect x="46" y="18" width="22" height="18" fill="#e05010" />
+<rect x="69" y="18" width="22" height="18" fill="#e05010" />
+<path d="M45 0h1v36h-1zM68 0h1v36h-1z" class="tone-0" fill="#000000" />
+<rect x="53" y="23" width="3" height="8" class="tone-0" fill="#000000" />
+<rect x="58" y="23" width="3" height="8" class="tone-0" fill="#000000" />
+</g></g>
+<!-- main normal button stop pressed; main bar button stop pressed; library normal button stop pressed -->
+<g clip-path="url(#controls-transport-c7)"><g transform="translate(106 -18)"><rect x="46" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="69" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="46" y="18" width="22" height="18" fill="#e05010" />
+<rect x="69" y="18" width="22" height="18" fill="#e05010" />
+<path d="M68 0h1v36h-1zM91 0h1v36h-1z" class="tone-0" fill="#000000" />
+<path d="M92 0h20v1h1v17h-21z" class="tone-459" fill="#70777a" />
+<path d="M92 18h21v17h-1v1h-20z" fill="#e05010" />
+<rect x="76" y="23" width="8" height="8" class="tone-0" fill="#000000" />
+</g></g>
+<!-- main normal button next normal; main bar button next normal; library normal button next normal -->
+<g clip-path="url(#controls-transport-c8)"><g transform="translate(108 0)"><rect x="69" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="69" y="18" width="22" height="18" fill="#e05010" />
+<path d="M91 0h1v36h-1zM113 0h23v1h-22v14h22v2h-22v14h22v5h-23z" class="tone-0" fill="#000000" />
+<path d="M112 0h1v1h-1zM114 1h1v1h-1zM114 14h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M92 0h20v1h1v17h-21zM115 1h20v1h1v12h-1v1h-20v-1h-1v-12h1z" class="tone-459" fill="#70777a" />
+<path d="M114 17h1v1h-1z" fill="#a43809" />
+<path d="M115 17h20v1h1v12h-1v1h-20v-1h-1v-12h1zM92 18h21v17h-1v1h-20z" fill="#e05010" />
+<g><polygon points="98,5 98,13 103,9" class="tone-898" fill="#e0e7ea" /><rect x="104" y="5" width="2" height="8" class="tone-898" fill="#e0e7ea" /></g>
+</g></g>
+<!-- main normal button next pressed; main bar button next pressed; library normal button next pressed -->
+<g clip-path="url(#controls-transport-c9)"><g transform="translate(132 -18)"><rect x="69" y="0" width="22" height="18" class="tone-459" fill="#70777a" />
+<rect x="69" y="18" width="22" height="18" fill="#e05010" />
+<path d="M91 0h1v36h-1zM113 0h23v1h-22v14h22v2h-22v14h22v5h-23z" class="tone-0" fill="#000000" />
+<path d="M92 0h20v1h1v17h-21z" class="tone-459" fill="#70777a" />
+<path d="M114 17h1v1h-1zM114 30h1v1h-1zM112 35h1v1h-1z" fill="#a43809" />
+<path d="M115 17h20v1h1v12h-1v1h-20v-1h-1v-12h1zM92 18h21v17h-1v1h-20z" fill="#e05010" />
+<g transform="translate(0 18)"><polygon points="98,5 98,13 103,9" class="tone-0" fill="#000000" /><rect x="104" y="5" width="2" height="8" class="tone-0" fill="#000000" /></g>
+</g></g>
+<!-- main normal button open-file normal; main bar button open-file normal; library normal button open-file normal -->
+<g clip-path="url(#controls-transport-c10)"><g transform="translate(134 0)"><path d="M113 0h23v1h-22v14h22v2h-22v14h22v5h-23z" class="tone-0" fill="#000000" />
+<path d="M112 0h1v1h-1zM114 1h1v1h-1zM135 1h1v1h-1zM114 14h1v1h-1zM135 14h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M92 0h20v1h1v17h-21zM115 1h20v1h1v12h-1v1h-20v-1h-1v-12h1z" class="tone-459" fill="#70777a" />
+<path d="M114 17h1v1h-1zM135 17h1v1h-1z" fill="#a43809" />
+<path d="M115 17h20v1h1v12h-1v1h-20v-1h-1v-12h1z" fill="#e05010" />
+<g><polygon points="121,8 129,8 125,4" class="tone-898" fill="#e0e7ea" /><rect x="121" y="10" width="8" height="2" class="tone-898" fill="#e0e7ea" /></g>
+</g></g>
+<!-- main normal button open-file pressed; main bar button open-file pressed; library normal button open-file pressed -->
+<g clip-path="url(#controls-transport-c11)"><g transform="translate(-114 4)"><path d="M113 0h23v1h-22v14h22v2h-22v14h22v5h-23z" class="tone-0" fill="#000000" />
+<path d="M114 14h1v1h-1zM135 14h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M92 0h20v1h1v17h-21zM115 1h20v1h1v12h-1v1h-20v-1h-1v-12h1z" class="tone-459" fill="#70777a" />
+<path d="M114 17h1v1h-1zM135 17h1v1h-1zM114 30h1v1h-1zM135 30h1v1h-1z" fill="#a43809" />
+<path d="M115 17h20v1h1v12h-1v1h-20v-1h-1v-12h1zM92 18h21v17h-1v1h-20z" fill="#e05010" />
+<g transform="translate(0 16)"><polygon points="121,8 129,8 125,4" class="tone-0" fill="#000000" /><rect x="121" y="10" width="8" height="2" class="tone-0" fill="#000000" /></g>
+</g></g>
+</svg>

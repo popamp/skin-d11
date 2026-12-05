@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="9" viewBox="0 0 280 9">
+<defs>
+<clipPath id="title-buttons-c0"><rect x="0" y="0" width="9" height="9" /></clipPath>
+<clipPath id="title-buttons-c1"><rect x="11" y="0" width="9" height="9" /></clipPath>
+<clipPath id="title-buttons-c2"><rect x="22" y="0" width="9" height="9" /></clipPath>
+<clipPath id="title-buttons-c3"><rect x="33" y="0" width="9" height="9" /></clipPath>
+<clipPath id="title-buttons-c4"><rect x="44" y="0" width="9" height="9" /></clipPath>
+<clipPath id="title-buttons-c5"><rect x="55" y="0" width="9" height="9" /></clipPath>
+<clipPath id="title-buttons-c6"><rect x="66" y="0" width="9" height="9" /></clipPath>
+<clipPath id="title-buttons-c7"><rect x="77" y="0" width="9" height="9" /></clipPath>
+<clipPath id="title-buttons-c8"><rect x="88" y="0" width="9" height="9" /></clipPath>
+<clipPath id="title-buttons-c9"><rect x="99" y="0" width="9" height="9" /></clipPath>
+<clipPath id="title-buttons-c10"><rect x="110" y="0" width="9" height="9" /></clipPath>
+<clipPath id="title-buttons-c11"><rect x="121" y="0" width="9" height="9" /></clipPath>
+</defs>
+<!-- library bar_button button toggle-library-maximize normal -->
+<g clip-path="url(#title-buttons-c0)"><g transform="translate(0 0)"><rect x="2" y="2" width="5" height="5" class="tone-898" fill="#e0e7ea" />
+<path d="M1 0h7v1h-7zM10 0h7v1h-7zM0 1h1v7h-1zM8 1h2v7h-2zM1 8h7v1h-7zM10 8h7v1h-7z" class="tone-0" fill="#000000" />
+<path d="M0 0h1v1h-1zM8 0h2v1h-2zM0 8h1v1h-1zM8 8h2v1h-2z" class="tone-235" fill="#383e40" />
+<path d="M1 1h1v1h-1zM7 1h1v1h-1zM1 7h1v1h-1zM7 7h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M2 1h5v1h-5zM1 2h1v5h-1zM7 2h1v5h-1zM2 7h5v1h-5z" class="tone-459" fill="#70777a" />
+<path d="M10 1h1v1h-1zM10 7h1v1h-1z" fill="#a43809" />
+<path d="M10 2h1v5h-1z" fill="#e05010" />
+<path d="M3 4h3v2h-3z" class="tone-459" fill="#70777a" />
+</g></g>
+<!-- library bar_button button toggle-library-maximize pressed -->
+<g clip-path="url(#title-buttons-c1)"><g transform="translate(2 0)"><rect x="11" y="2" width="5" height="5" class="tone-0" fill="#000000" />
+<path d="M1 0h7v1h-7zM10 0h7v1h-7zM8 1h2v7h-2zM17 1h1v7h-1zM1 8h7v1h-7zM10 8h7v1h-7z" class="tone-0" fill="#000000" />
+<path d="M8 0h2v1h-2zM17 0h1v1h-1zM8 8h2v1h-2zM17 8h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M7 1h1v1h-1zM7 7h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M7 2h1v5h-1z" class="tone-459" fill="#70777a" />
+<path d="M10 1h1v1h-1zM16 1h1v1h-1zM10 7h1v1h-1zM16 7h1v1h-1z" fill="#a43809" />
+<path d="M11 1h5v1h-5zM10 2h1v5h-1zM16 2h1v5h-1zM11 7h5v1h-5z" fill="#e05010" />
+<path d="M12 4h3v2h-3z" fill="#e05010" />
+</g></g>
+<!-- main bar_button button main normal -->
+<g clip-path="url(#title-buttons-c2)"><g transform="translate(22 0)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1zM1 0h7v1h-7zM10 0h7v1h-7zM0 1h1v7h-1zM8 1h2v7h-2zM1 8h7v2h-7zM10 8h7v2h-7zM0 10h1v7h-1zM8 10h2v7h-2z" class="tone-0" fill="#000000" />
+<path d="M0 0h1v1h-1zM8 0h2v1h-2zM0 8h1v2h-1zM8 8h2v2h-2z" class="tone-235" fill="#383e40" />
+<path d="M1 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM1 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M2 1h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 1h5v1h1v5h-1v1h-5v-1h-1v-5h1z" class="tone-459" fill="#70777a" />
+<path d="M1 10h1v1h-1zM7 10h1v1h-1zM10 10h1v1h-1z" fill="#a43809" />
+<path d="M2 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 10h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<g><path d="M2.5 6.5L7 2M2 7L3.5 5.5" fill="none" stroke-width="1" class="tone-898-stroke" stroke="#e0e7ea" /><circle cx="4.5" cy="4.5" r="1.2" fill="none" class="tone-898-stroke" stroke="#e0e7ea" /></g>
+<g transform="translate(0 9)"><path d="M2.5 6.5L7 2M2 7L3.5 5.5" fill="none" stroke-width="1" class="tone-0-stroke" stroke="#000000" /><circle cx="4.5" cy="4.5" r="1.2" fill="none" class="tone-0-stroke" stroke="#000000" /></g>
+</g></g>
+<!-- main bar_button button minimize normal -->
+<g clip-path="url(#title-buttons-c3)"><g transform="translate(24 0)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1zM1 0h7v1h-7zM10 0h7v1h-7zM19 0h7v1h-7zM8 1h2v7h-2zM17 1h2v7h-2zM1 8h7v2h-7zM10 8h7v2h-7zM19 8h7v2h-7zM8 10h2v7h-2zM17 10h2v7h-2z" class="tone-0" fill="#000000" />
+<path d="M8 0h2v1h-2zM17 0h2v1h-2zM8 8h2v2h-2zM17 8h2v2h-2z" class="tone-235" fill="#383e40" />
+<path d="M7 1h1v1h-1zM10 1h1v1h-1zM16 1h1v1h-1zM19 1h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1zM16 7h1v1h-1zM19 7h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M2 1h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 1h5v1h1v5h-1v1h-5v-1h-1v-5h1zM20 1h5v1h1v5h-1v1h-5v-1h-1v-5h1z" class="tone-459" fill="#70777a" />
+<path d="M7 10h1v1h-1zM10 10h1v1h-1zM16 10h1v1h-1zM19 10h1v1h-1z" fill="#a43809" />
+<path d="M2 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM20 10h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<g><path d="M2.5 6.5L7 2M2 7L3.5 5.5" fill="none" stroke-width="1" class="tone-898-stroke" stroke="#e0e7ea" /><circle cx="4.5" cy="4.5" r="1.2" fill="none" class="tone-898-stroke" stroke="#e0e7ea" /></g>
+<g transform="translate(0 9)"><path d="M2.5 6.5L7 2M2 7L3.5 5.5" fill="none" stroke-width="1" class="tone-0-stroke" stroke="#000000" /><circle cx="4.5" cy="4.5" r="1.2" fill="none" class="tone-0-stroke" stroke="#000000" /></g>
+<g><polygon points="11,3 16,3 13.5,5.5" class="tone-898" fill="#e0e7ea" /></g>
+<g><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-898-stroke" stroke="#e0e7ea" /></g>
+<g transform="translate(0 9)"><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-0-stroke" stroke="#000000" /></g>
+</g></g>
+<!-- main bar_button button exit normal; equalizer bar_button button toggle-eq-window normal; playlist bar_button button toggle-playlist-window normal; library bar_button button toggle-library-window normal; plugin bar_button button close-window normal -->
+<g clip-path="url(#title-buttons-c4)"><g transform="translate(26 0)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1zM10 0h7v1h-7zM19 0h7v1h-7zM17 1h2v7h-2zM10 8h7v2h-7zM19 8h7v2h-7zM17 10h2v7h-2z" class="tone-0" fill="#000000" />
+<path d="M17 0h2v1h-2zM26 0h1v1h-1zM17 8h2v2h-2zM26 8h1v2h-1z" class="tone-235" fill="#383e40" />
+<path d="M16 1h1v1h-1zM19 1h1v1h-1zM25 1h1v1h-1zM16 7h1v1h-1zM19 7h1v1h-1zM25 7h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M11 1h5v1h1v5h-1v1h-5v-1h-1v-5h1zM20 1h5v1h1v5h-1v1h-5v-1h-1v-5h1z" class="tone-459" fill="#70777a" />
+<path d="M16 10h1v1h-1zM19 10h1v1h-1zM25 10h1v1h-1z" fill="#a43809" />
+<path d="M11 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM20 10h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<rect x="28" y="1" width="273" height="13" class="tone-333" fill="#50575a" />
+<g><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-898-stroke" stroke="#e0e7ea" /></g>
+<g transform="translate(0 9)"><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-0-stroke" stroke="#000000" /></g>
+</g></g>
+<!-- main bar_button button main pressed -->
+<g clip-path="url(#title-buttons-c5)"><g transform="translate(55 -9)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1zM0 1h1v7h-1zM8 1h2v7h-2zM1 8h7v2h-7zM10 8h7v2h-7zM0 10h1v7h-1zM8 10h2v7h-2zM1 17h7v2h-7zM10 17h7v2h-7zM0 19h1v7h-1zM8 19h2v7h-2z" class="tone-0" fill="#000000" />
+<path d="M0 8h1v2h-1zM8 8h2v2h-2zM0 17h1v2h-1zM8 17h2v2h-2z" class="tone-235" fill="#383e40" />
+<path d="M1 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1zM1 19h1v1h-1zM7 19h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M2 1h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 1h5v1h1v5h-1v1h-5v-1h-1v-5h1zM2 19h5v1h1v5h-1v1h-5v-1h-1v-5h1z" class="tone-459" fill="#70777a" />
+<path d="M1 10h1v1h-1zM7 10h1v1h-1zM10 10h1v1h-1zM1 16h1v1h-1zM7 16h1v1h-1zM10 16h1v1h-1zM10 19h1v1h-1z" fill="#a43809" />
+<path d="M2 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 19h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<g><path d="M2.5 6.5L7 2M2 7L3.5 5.5" fill="none" stroke-width="1" class="tone-898-stroke" stroke="#e0e7ea" /><circle cx="4.5" cy="4.5" r="1.2" fill="none" class="tone-898-stroke" stroke="#e0e7ea" /></g>
+<g transform="translate(0 9)"><path d="M2.5 6.5L7 2M2 7L3.5 5.5" fill="none" stroke-width="1" class="tone-0-stroke" stroke="#000000" /><circle cx="4.5" cy="4.5" r="1.2" fill="none" class="tone-0-stroke" stroke="#000000" /></g>
+</g></g>
+<!-- main bar_button button minimize pressed -->
+<g clip-path="url(#title-buttons-c6)"><g transform="translate(57 -9)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1zM8 1h2v7h-2zM17 1h2v7h-2zM1 8h7v2h-7zM10 8h7v2h-7zM19 8h7v2h-7zM8 10h2v7h-2zM17 10h2v7h-2zM1 17h7v2h-7zM10 17h7v2h-7zM8 19h2v7h-2z" class="tone-0" fill="#000000" />
+<path d="M8 8h2v2h-2zM17 8h2v2h-2zM8 17h2v2h-2zM17 17h2v1h-1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M7 7h1v1h-1zM10 7h1v1h-1zM16 7h1v1h-1zM19 7h1v1h-1zM7 19h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M2 1h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 1h5v1h1v5h-1v1h-5v-1h-1v-5h1zM20 1h5v1h1v5h-1v1h-5v-1h-1v-5h1zM2 19h5v1h1v5h-1v1h-5v-1h-1v-5h1z" class="tone-459" fill="#70777a" />
+<path d="M7 10h1v1h-1zM10 10h1v1h-1zM16 10h1v1h-1zM19 10h1v1h-1zM7 16h1v1h-1zM10 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM10 19h1v1h-1zM16 19h1v1h-1z" fill="#a43809" />
+<path d="M2 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM20 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 19h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<g><path d="M2.5 6.5L7 2M2 7L3.5 5.5" fill="none" stroke-width="1" class="tone-898-stroke" stroke="#e0e7ea" /><circle cx="4.5" cy="4.5" r="1.2" fill="none" class="tone-898-stroke" stroke="#e0e7ea" /></g>
+<g transform="translate(0 9)"><path d="M2.5 6.5L7 2M2 7L3.5 5.5" fill="none" stroke-width="1" class="tone-0-stroke" stroke="#000000" /><circle cx="4.5" cy="4.5" r="1.2" fill="none" class="tone-0-stroke" stroke="#000000" /></g>
+<g transform="translate(0 9)"><polygon points="11,3 16,3 13.5,5.5" class="tone-0" fill="#000000" /></g>
+<g><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-898-stroke" stroke="#e0e7ea" /></g>
+<g transform="translate(0 9)"><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-0-stroke" stroke="#000000" /></g>
+</g></g>
+<!-- main bar_button button exit pressed; equalizer bar_button button toggle-eq-window pressed; playlist bar_button button toggle-playlist-window pressed; library bar_button button toggle-library-window pressed; plugin bar_button button close-window pressed -->
+<g clip-path="url(#title-buttons-c7)"><g transform="translate(59 -9)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1zM17 1h2v7h-2zM10 8h7v2h-7zM19 8h7v2h-7zM17 10h2v7h-2zM10 17h7v2h-7z" class="tone-0" fill="#000000" />
+<path d="M17 8h2v2h-2zM26 8h1v2h-1zM17 17h2v1h-1v1h-1zM26 17h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M16 7h1v1h-1zM19 7h1v1h-1zM25 7h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M11 1h5v1h1v5h-1v1h-5v-1h-1v-5h1zM20 1h5v1h1v5h-1v1h-5v-1h-1v-5h1z" class="tone-459" fill="#70777a" />
+<path d="M16 10h1v1h-1zM19 10h1v1h-1zM25 10h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM25 16h1v1h-1zM16 19h1v1h-1z" fill="#a43809" />
+<path d="M11 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM20 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 19h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<rect x="28" y="1" width="273" height="13" class="tone-333" fill="#50575a" />
+<rect x="28" y="16" width="273" height="13" class="tone-333" fill="#50575a" />
+<g><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-898-stroke" stroke="#e0e7ea" /></g>
+<g transform="translate(0 9)"><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-0-stroke" stroke="#000000" /></g>
+</g></g>
+<!-- main bar_button toggle shaded toggle-windowshade normal; equalizer bar_button toggle shaded toggle-eq-shade normal; playlist bar_button toggle shaded toggle-pl-shade normal -->
+<g clip-path="url(#title-buttons-c8)"><g transform="translate(88 -18)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1zM0 10h1v7h-1zM8 10h2v7h-2zM1 17h7v2h-7zM10 17h7v2h-7zM0 19h1v7h-1zM8 19h2v7h-2zM1 26h7v2h-7zM10 26h7v2h-7zM0 28h1v7h-1zM8 28h2v7h-2z" class="tone-0" fill="#000000" />
+<path d="M0 17h1v2h-1zM8 17h2v2h-2zM0 26h1v2h-1zM8 26h2v2h-2z" class="tone-235" fill="#383e40" />
+<path d="M1 19h1v1h-1zM7 19h1v1h-1zM1 25h1v1h-1zM7 25h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M2 19h5v1h1v5h-1v1h-5v-1h-1v-5h1zM2 28h5v1h1v5h-1v1h-5v-1h-1v-5h1z" class="tone-459" fill="#70777a" />
+<path d="M1 16h1v1h-1zM7 16h1v1h-1zM10 16h1v1h-1zM10 19h1v1h-1zM10 25h1v1h-1zM10 28h1v1h-1z" fill="#a43809" />
+<path d="M2 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 19h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 28h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<path d="M4 21h1v1h-1zM3 22h1v1h-1zM5 22h1v1h-1zM2 23h1v1h-1zM6 23h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M4 22h1v1h1v1h-3v-1h1z" class="tone-898" fill="#e0e7ea" />
+<g transform="translate(0 9)"><path d="M2.5 6.5L7 2M2 7L3.5 5.5" fill="none" stroke-width="1" class="tone-0-stroke" stroke="#000000" /><circle cx="4.5" cy="4.5" r="1.2" fill="none" class="tone-0-stroke" stroke="#000000" /></g>
+</g></g>
+<!-- main bar_button toggle shaded toggle-windowshade pressed; equalizer bar_button toggle shaded toggle-eq-shade pressed; playlist bar_button toggle shaded toggle-pl-shade pressed -->
+<g clip-path="url(#title-buttons-c9)"><g transform="translate(90 -18)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1zM8 10h2v7h-2zM17 10h2v7h-2zM1 17h7v2h-7zM10 17h7v2h-7zM8 19h2v7h-2zM1 26h7v2h-7zM10 26h7v2h-7zM8 28h2v7h-2z" class="tone-0" fill="#000000" />
+<path d="M8 17h2v2h-2zM17 17h2v1h-1v1h-1zM8 26h2v2h-2zM17 26h1v2h-1z" class="tone-235" fill="#383e40" />
+<path d="M7 19h1v1h-1zM7 25h1v1h-1zM7 28h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M2 19h5v1h1v5h-1v1h-5v-1h-1v-5h1zM2 28h5v1h1v5h-1v1h-5v-1h-1v-5h1z" class="tone-459" fill="#70777a" />
+<path d="M7 16h1v1h-1zM10 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM10 19h1v1h-1zM16 19h1v1h-1zM10 25h1v1h-1zM16 25h1v1h-1zM10 28h1v1h-1zM16 28h1v1h-1z" fill="#a43809" />
+<path d="M2 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM20 10h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 19h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 28h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<path d="M13 22h1v1h1v1h-3v-1h1z" class="tone-0" fill="#000000" />
+<path d="M13 21h1v1h-1zM12 22h1v1h-1zM14 22h1v1h-1zM11 23h1v1h-1zM15 23h1v1h-1z" fill="#6c2203" />
+<g transform="translate(0 9)"><path d="M2.5 6.5L7 2M2 7L3.5 5.5" fill="none" stroke-width="1" class="tone-0-stroke" stroke="#000000" /><circle cx="4.5" cy="4.5" r="1.2" fill="none" class="tone-0-stroke" stroke="#000000" /></g>
+<g transform="translate(0 9)"><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-0-stroke" stroke="#000000" /></g>
+</g></g>
+<!-- main bar_button toggle shaded toggle-windowshade on; equalizer bar_button toggle shaded toggle-eq-shade on; playlist bar_button toggle shaded toggle-pl-shade on -->
+<g clip-path="url(#title-buttons-c10)"><g transform="translate(110 -27)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1zM0 19h1v7h-1zM8 19h2v7h-2zM1 26h7v2h-7zM10 26h7v2h-7zM0 28h1v7h-1zM8 28h2v7h-2zM1 35h7v1h-7z" class="tone-0" fill="#000000" />
+<path d="M1 36h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M2 36h13v1h1v5h-1v1h-13v-1h-1v-5h1z" class="tone-145" fill="#20272a" />
+<path d="M0 26h1v2h-1zM8 26h2v2h-2zM0 35h1v1h-1zM8 35h2v1h-2z" class="tone-235" fill="#383e40" />
+<path d="M1 25h1v1h-1zM7 25h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM1 34h1v1h-1zM7 34h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M2 19h5v1h1v5h-1v1h-5v-1h-1v-5h1zM2 28h5v1h1v5h-1v1h-5v-1h-1v-5h1z" class="tone-459" fill="#70777a" />
+<path d="M10 25h1v1h-1zM10 28h1v1h-1zM10 34h1v1h-1z" fill="#a43809" />
+<path d="M11 19h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 28h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<path d="M4 30h1v1h-1zM3 31h1v1h-1zM5 31h1v1h-1zM2 32h1v1h-1zM6 32h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M4 31h1v1h1v1h-3v-1h1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- main bar_button toggle shaded toggle-windowshade on_pressed; equalizer bar_button toggle shaded toggle-eq-shade on_pressed; playlist bar_button toggle shaded toggle-pl-shade on_pressed -->
+<g clip-path="url(#title-buttons-c11)"><g transform="translate(112 -27)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1zM8 19h2v7h-2zM1 26h7v2h-7zM10 26h7v2h-7zM8 28h2v7h-2zM1 35h7v1h-7z" class="tone-0" fill="#000000" />
+<path d="M15 36h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M2 36h13v1h1v5h-1v1h-13v-1h-1v-5h1z" class="tone-145" fill="#20272a" />
+<path d="M8 26h2v2h-2zM17 26h1v2h-1zM8 35h2v1h-2zM17 35h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M7 25h1v1h-1zM7 28h1v1h-1zM7 34h1v1h-1zM17 36h1v1h-1zM19 36h2v1h-2z" class="tone-333" fill="#50575a" />
+<path d="M2 19h5v1h1v5h-1v1h-5v-1h-1v-5h1zM2 28h5v1h1v5h-1v1h-5v-1h-1v-5h1zM18 36h1v1h2v-1h1v1h2v-1h1v1h1v5h-1v1h-1v-1h-2v1h-1v-1h-2v1h-1v-1h-1v-5h1z" class="tone-459" fill="#70777a" />
+<path d="M10 25h1v1h-1zM16 25h1v1h-1zM10 28h1v1h-1zM16 28h1v1h-1zM10 34h1v1h-1zM16 34h1v1h-1z" fill="#a43809" />
+<path d="M11 19h5v1h1v5h-1v1h-5v-1h-1v-5h1zM11 28h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<path d="M13 31h1v1h1v1h-3v-1h1z" class="tone-0" fill="#000000" />
+<path d="M13 30h1v1h-1zM12 31h1v1h-1zM14 31h1v1h-1zM11 32h1v1h-1zM15 32h1v1h-1z" fill="#6c2203" />
+</g></g>
+</svg>

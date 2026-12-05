@@ -1,0 +1,576 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="196" viewBox="0 0 280 196">
+<defs>
+<clipPath id="playlist-c0"><rect x="0" y="0" width="3" height="72" /></clipPath>
+<clipPath id="playlist-c1"><rect x="5" y="0" width="3" height="54" /></clipPath>
+<clipPath id="playlist-c2"><rect x="10" y="0" width="3" height="54" /></clipPath>
+<clipPath id="playlist-c3"><rect x="15" y="0" width="3" height="54" /></clipPath>
+<clipPath id="playlist-c4"><rect x="20" y="0" width="3" height="54" /></clipPath>
+<clipPath id="playlist-c5"><rect x="25" y="0" width="150" height="38" /></clipPath>
+<clipPath id="playlist-c6"><rect x="0" y="74" width="125" height="38" /></clipPath>
+<clipPath id="playlist-c7"><rect x="127" y="74" width="75" height="38" /></clipPath>
+<clipPath id="playlist-c8"><rect x="204" y="74" width="25" height="38" /></clipPath>
+<clipPath id="playlist-c9"><rect x="231" y="74" width="20" height="29" /></clipPath>
+<clipPath id="playlist-c10"><rect x="253" y="74" width="12" height="29" /></clipPath>
+<clipPath id="playlist-c11"><rect x="0" y="114" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c12"><rect x="24" y="114" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c13"><rect x="48" y="114" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c14"><rect x="72" y="114" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c15"><rect x="96" y="114" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c16"><rect x="120" y="114" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c17"><rect x="144" y="114" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c18"><rect x="168" y="114" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c19"><rect x="192" y="114" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c20"><rect x="216" y="114" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c21"><rect x="240" y="114" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c22"><rect x="0" y="134" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c23"><rect x="24" y="134" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c24"><rect x="48" y="134" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c25"><rect x="72" y="134" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c26"><rect x="96" y="134" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c27"><rect x="120" y="134" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c28"><rect x="144" y="134" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c29"><rect x="168" y="134" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c30"><rect x="192" y="134" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c31"><rect x="216" y="134" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c32"><rect x="240" y="134" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c33"><rect x="0" y="154" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c34"><rect x="24" y="154" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c35"><rect x="48" y="154" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c36"><rect x="72" y="154" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c37"><rect x="96" y="154" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c38"><rect x="120" y="154" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c39"><rect x="144" y="154" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c40"><rect x="168" y="154" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c41"><rect x="192" y="154" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c42"><rect x="216" y="154" width="22" height="18" /></clipPath>
+<clipPath id="playlist-c43"><rect x="240" y="154" width="8" height="18" /></clipPath>
+<clipPath id="playlist-c44"><rect x="250" y="154" width="8" height="18" /></clipPath>
+<clipPath id="playlist-c45"><rect x="0" y="174" width="50" height="14" /></clipPath>
+<clipPath id="playlist-c46"><rect x="52" y="174" width="50" height="14" /></clipPath>
+<clipPath id="playlist-c47"><rect x="104" y="174" width="25" height="14" /></clipPath>
+<clipPath id="playlist-c48"><rect x="131" y="174" width="25" height="14" /></clipPath>
+<clipPath id="playlist-c49"><rect x="158" y="174" width="25" height="6" /></clipPath>
+<clipPath id="playlist-c50"><rect x="185" y="174" width="25" height="6" /></clipPath>
+<clipPath id="playlist-c51"><rect x="212" y="174" width="25" height="6" /></clipPath>
+<clipPath id="playlist-c52"><rect x="239" y="174" width="25" height="6" /></clipPath>
+<clipPath id="playlist-c53"><rect x="0" y="190" width="25" height="6" /></clipPath>
+<clipPath id="playlist-c54"><rect x="27" y="190" width="25" height="6" /></clipPath>
+</defs>
+<!-- playlist normal popup bar -->
+<g clip-path="url(#playlist-c0)"><g transform="translate(-100 -111)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="100" y="111" width="3" height="47" class="tone-145" fill="#20272a" />
+<rect x="100" y="159" width="3" height="24" class="tone-333" fill="#50575a" />
+<path d="M98 111h1v1h-1zM104 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+</g></g>
+<!-- playlist normal popup bar -->
+<g clip-path="url(#playlist-c1)"><g transform="translate(-43 -111)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="48" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="48" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal popup bar -->
+<g clip-path="url(#playlist-c2)"><g transform="translate(-140 -111)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="150" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="150" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<path d="M148 111h1v1h-1zM154 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+</g></g>
+<!-- playlist normal popup bar -->
+<g clip-path="url(#playlist-c3)"><g transform="translate(-185 -111)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="200" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="200" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<path d="M198 111h1v1h-1zM204 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+</g></g>
+<!-- playlist normal popup bar -->
+<g clip-path="url(#playlist-c4)"><g transform="translate(-230 -111)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="250" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="250" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<path d="M248 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+</g></g>
+<!-- playlist normal image normal; library normal image normal; plugin normal image normal -->
+<g clip-path="url(#playlist-c5)"><g transform="translate(-101 -72)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="150" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="200" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="250" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<path d="M263 73h4v1h-4z" class="tone-0" fill="#000000" />
+<path d="M256 72h1v1h-1zM263 72h1v1h-1zM266 72h1v1h-1zM125 111h1v1h-1zM127 111h1v1h-1zM148 111h1v1h-1zM154 111h1v1h-1zM175 111h1v1h-1zM177 111h1v1h-1zM198 111h1v1h-1zM204 111h1v1h-1zM225 111h1v1h-1zM227 111h1v1h-1zM248 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M13 72h112v1h-112zM126 72h130v1h-130zM264 72h2v1h-2z" class="tone-145" fill="#20272a" />
+<path d="M257 73h1v1h-1zM262 73h1v1h-1zM267 73h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M1 72h10v2h114v35h-124zM258 72h4v2h6v-2h7v37h-149v-35h132z" class="tone-333" fill="#50575a" />
+<path d="M233 80h20v1h-20zM132 81h91v1h-91zM232 81h1v17h-1zM253 81h1v17h-1zM131 82h1v8h-1zM223 82h1v20h-1zM132 90h57v1h-57zM189 91h1v11h-1zM132 93h54v1h-9v8h9v1h-54v-1h7v-8h-7zM131 94h1v8h-1zM186 94h1v8h-1zM233 98h20v1h-20zM190 102h33v1h-33z" class="tone-0" fill="#000000" />
+<path d="M132 82h1v1h-1zM222 82h1v1h-1zM132 89h1v1h-1zM189 90h1v1h-1zM190 101h1v1h-1zM222 101h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M133 82h89v1h1v18h-1v1h-31v-1h-1v-11h-57v-1h-1v-6h1z" class="tone-145" fill="#20272a" />
+<path d="M232 80h1v1h-1zM253 80h1v1h-1zM131 81h1v1h-1zM223 81h1v1h-1zM131 90h1v1h-1zM188 91h1v1h-1zM131 93h1v1h-1zM186 93h1v1h-1zM270 97h2v1h-2zM232 98h1v1h-1zM253 98h1v1h-1zM268 99h4v1h-4zM266 101h6v1h-6zM131 102h1v1h-1zM186 102h1v1h-1zM189 102h1v1h-1zM223 102h1v1h-1zM264 103h8v1h-8zM262 105h10v1h-10z" class="tone-235" fill="#383e40" />
+<path d="M233 81h1v1h-1zM252 81h1v1h-1zM132 94h1v1h-1zM185 94h1v1h-1zM233 97h1v1h-1zM252 97h1v1h-1zM132 101h1v1h-1zM185 101h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M234 81h18v1h1v15h-1v1h-18v-1h-1v-15h1zM133 94h6v8h-6v-1h-1v-6h1zM177 94h8v1h1v6h-1v1h-8z" class="tone-459" fill="#70777a" />
+<rect x="140" y="94" width="8" height="8" class="tone-459" fill="#70777a" />
+<rect x="149" y="94" width="9" height="8" class="tone-459" fill="#70777a" />
+<rect x="159" y="94" width="9" height="8" class="tone-459" fill="#70777a" />
+<rect x="169" y="94" width="7" height="8" class="tone-459" fill="#70777a" />
+<path d="M136 96h1v1h-1zM180 96h1v1h-1zM182 96h1v1h-1zM135 97h1v2h-1zM179 97h1v1h-1zM183 97h1v1h-1zM136 99h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M237 85h2v2h-2zM240 85h9v2h-9zM237 88h2v2h-2zM240 88h9v2h-9zM237 91h2v2h-2zM240 91h9v2h-9zM133 96h1v4h-1zM137 96h1v4h-1v-1h-1v-2h1zM181 96h1v1h1v1h-3v-1h1zM210 97h1v1h-1zM179 99h5v1h-5zM210 99h1v1h-1z" class="tone-898" fill="#e0e7ea" />
+<rect x="162" y="96" width="3" height="4" class="tone-898" fill="#e0e7ea" />
+<path d="M144 96h1v1h-1zM144 99h1v1h-1z" class="tone-653" fill="#a4a7a9" />
+<path d="M161 96h1v4h-1zM165 96h1v4h-1zM171 96h1v1h-1zM172 97h1v2h-1zM171 99h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M143 96h1v1h-1zM145 97h1v2h-1zM143 99h1v1h-1z" class="tone-816" fill="#cbd2d5" />
+<path d="M142 96h1v1h2v2h-2v1h-1zM151 96h2v4h-2zM154 96h2v4h-2zM170 96h1v1h1v2h-1v1h-1zM174 96h1v4h-1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal image normal; library normal image normal; plugin normal image normal -->
+<g clip-path="url(#playlist-c6)"><g transform="translate(0 2)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M0 111h1v1h-1zM21 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<rect x="38" y="42" width="4" height="29" class="tone-145" fill="#20272a" />
+<rect x="48" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="100" y="111" width="3" height="47" class="tone-145" fill="#20272a" />
+<rect x="1" y="42" width="10" height="29" class="tone-333" fill="#50575a" />
+<rect x="33" y="42" width="4" height="29" class="tone-333" fill="#50575a" />
+<rect x="43" y="42" width="7" height="29" class="tone-333" fill="#50575a" />
+<path d="M12 72h1v1h-1zM23 111h1v1h-1zM44 111h1v1h-1zM54 111h1v1h-1zM75 111h1v1h-1zM77 111h1v1h-1zM98 111h1v1h-1zM104 111h1v1h-1zM125 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M13 72h112v1h-112zM126 72h130v1h-130z" class="tone-145" fill="#20272a" />
+<path d="M52 70h1v1h-1zM59 70h1v1h-1zM61 70h1v1h-1zM68 70h1v1h-1zM11 73h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M1 72h10v2h114v35h-124zM258 72h4v2h6v-2h7v37h-149v-35h132z" class="tone-333" fill="#50575a" />
+<path d="M15 80h20v1h-20zM44 80h20v1h-20zM73 80h20v1h-20zM102 80h20v1h-20zM14 81h1v17h-1zM35 81h1v17h-1zM43 81h1v17h-1zM64 81h1v17h-1zM72 81h1v17h-1zM93 81h1v17h-1zM101 81h1v17h-1zM122 81h1v17h-1zM15 98h20v1h-20zM44 98h20v1h-20zM73 98h20v1h-20zM102 98h20v1h-20z" class="tone-0" fill="#000000" />
+<path d="M14 80h1v1h-1zM35 80h1v1h-1zM43 80h1v1h-1zM64 80h1v1h-1zM72 80h1v1h-1zM93 80h1v1h-1zM101 80h1v1h-1zM122 80h1v1h-1zM14 98h1v1h-1zM35 98h1v1h-1zM43 98h1v1h-1zM64 98h1v1h-1zM72 98h1v1h-1zM93 98h1v1h-1zM101 98h1v1h-1zM122 98h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M15 81h1v1h-1zM34 81h1v1h-1zM44 81h1v1h-1zM63 81h1v1h-1zM73 81h1v1h-1zM92 81h1v1h-1zM102 81h1v1h-1zM121 81h1v1h-1zM15 97h1v1h-1zM34 97h1v1h-1zM44 97h1v1h-1zM63 97h1v1h-1zM73 97h1v1h-1zM92 97h1v1h-1zM102 97h1v1h-1zM121 97h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M16 81h18v1h1v15h-1v1h-18v-1h-1v-15h1zM45 81h18v1h1v15h-1v1h-18v-1h-1v-15h1zM74 81h18v1h1v15h-1v1h-18v-1h-1v-15h1zM103 81h18v1h1v15h-1v1h-18v-1h-1v-15h1z" class="tone-459" fill="#70777a" />
+<path d="M111 86h2v1h-2zM110 87h1v1h-1zM113 87h1v1h-1zM109 88h1v1h-1zM114 88h1v1h-1zM108 89h1v1h-1zM115 89h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M24 85h2v3h3v2h-3v3h-2v-3h-3v-2h3zM79 85h2v2h-2zM82 85h2v2h-2zM85 85h2v2h-2zM111 87h2v1h1v1h1v1h1v1h-8v-1h1v-1h1v-1h1zM50 88h8v2h-8zM79 88h2v2h-2zM85 88h2v2h-2zM79 91h2v2h-2zM82 91h2v2h-2zM85 91h2v2h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal image normal -->
+<g clip-path="url(#playlist-c7)"><g transform="translate(-78 74)"><rect x="205" y="2" width="75" height="35" class="tone-333" fill="#50575a" />
+<path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M179 0h25v1h-25zM205 0h75v1h-75z" class="tone-145" fill="#20272a" />
+<rect x="179" y="2" width="25" height="35" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal image normal; library normal image normal; plugin normal image normal -->
+<g clip-path="url(#playlist-c8)"><g transform="translate(25 74)"><rect x="205" y="2" width="75" height="35" class="tone-333" fill="#50575a" />
+<path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M179 0h25v1h-25zM205 0h75v1h-75z" class="tone-145" fill="#20272a" />
+<rect x="179" y="2" width="25" height="35" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal image normal; library normal image normal; plugin normal image normal -->
+<g clip-path="url(#playlist-c9)"><g transform="translate(200 32)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="38" y="42" width="4" height="29" class="tone-145" fill="#20272a" />
+<rect x="33" y="42" width="4" height="29" class="tone-333" fill="#50575a" />
+<rect x="43" y="42" width="7" height="29" class="tone-333" fill="#50575a" />
+<path d="M26 40h100v1h-100zM13 72h112v1h-112z" class="tone-145" fill="#20272a" />
+<path d="M52 42h1v1h-1zM52 50h1v1h-1zM52 53h1v1h-1zM52 70h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M1 72h10v2h114v35h-124z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal image normal; library normal image normal; plugin normal image normal -->
+<g clip-path="url(#playlist-c10)"><g transform="translate(253 32)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="1" y="42" width="10" height="29" class="tone-333" fill="#50575a" />
+<path d="M12 40h1v1h-1zM12 72h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M13 40h12v1h-12zM13 72h112v1h-112z" class="tone-145" fill="#20272a" />
+<path d="M1 22h24v2h-21v1h21v1h-21v1h21v1h-21v1h21v1h-21v1h21v1h-21v1h21v6h-14v2h-10zM1 72h10v2h114v35h-124z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c11)"><g transform="translate(0 3)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M0 111h1v1h-1zM21 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M1 112h1v1h-1zM20 112h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M2 112h18v1h1v16h-20v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M23 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M10 118h1v2h-1z" class="tone-459" fill="#70777a" />
+<path d="M11 117h1v1h-1zM11 120h1v1h-1zM5 123h1v1h-1zM7 123h1v1h-1zM13 123h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M5 117h1v6h-1zM7 117h1v6h-1zM9 117h2v1h-1v2h1v1h-1v3h-1zM13 117h1v6h-1zM11 118h1v2h-1zM11 121h1v3h-1zM6 123h1v1h-1zM14 123h2v1h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c12)"><g transform="translate(1 3)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M21 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M23 111h1v1h-1zM44 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M24 112h1v1h-1zM43 112h1v1h-1z" fill="#a43809" />
+<path d="M25 112h18v1h1v16h-20v-16h1z" fill="#e05010" />
+<path d="M28 117h1v6h-1zM30 117h1v6h-1zM32 117h2v1h-1v2h1v1h-1v3h-1zM36 117h1v6h-1zM34 118h1v2h-1zM34 121h1v3h-1zM29 123h1v1h-1zM37 123h2v1h-2z" class="tone-0" fill="#000000" />
+<path d="M34 117h1v1h-1zM34 120h1v1h-1zM28 123h1v1h-1zM30 123h1v1h-1zM36 123h1v1h-1z" fill="#a43809" />
+<path d="M33 118h1v2h-1z" fill="#e05010" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c13)"><g transform="translate(-6 3)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M54 111h1v1h-1zM75 111h1v1h-1zM77 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M55 112h1v1h-1zM74 112h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M56 112h18v1h1v16h-20v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M60 118h1v2h-1z" class="tone-459" fill="#70777a" />
+<path d="M59 117h1v1h-1zM61 117h1v1h-1zM63 123h1v1h-1zM67 123h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M60 117h1v1h-1zM63 117h1v6h-1zM67 117h1v6h-1zM59 118h1v2h1v-2h1v6h-1v-3h-1v3h-1zM64 123h2v1h-2zM68 123h2v1h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c14)"><g transform="translate(-5 3)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="100" y="111" width="3" height="47" class="tone-145" fill="#20272a" />
+<path d="M75 111h1v1h-1zM77 111h1v1h-1zM98 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M78 112h1v1h-1zM97 112h1v1h-1z" fill="#a43809" />
+<path d="M79 112h18v1h1v16h-20v-16h1z" fill="#e05010" />
+<path d="M83 117h1v1h-1zM86 117h1v6h-1zM90 117h1v6h-1zM82 118h1v2h1v-2h1v6h-1v-3h-1v3h-1zM87 123h2v1h-2zM91 123h2v1h-2z" class="tone-0" fill="#000000" />
+<path d="M82 117h1v1h-1zM84 117h1v1h-1zM86 123h1v1h-1zM90 123h1v1h-1z" fill="#a43809" />
+<path d="M83 118h1v2h-1z" fill="#e05010" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c15)"><g transform="translate(-8 3)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="100" y="111" width="3" height="47" class="tone-145" fill="#20272a" />
+<path d="M104 111h1v1h-1zM125 111h1v1h-1zM127 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M105 112h1v1h-1zM124 112h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M106 112h18v1h1v16h-20v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M113 117h1v1h-1zM115 117h1v1h-1zM118 121h1v1h-1zM117 122h1v1h-1zM119 122h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M109 117h3v1h-1v5h1v1h-3v-1h1v-5h-1zM114 117h1v1h-1zM117 117h1v5h-1zM119 117h1v5h-1zM113 118h1v6h-1zM115 118h1v6h-1zM118 122h1v2h-1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c16)"><g transform="translate(-7 3)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="150" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<path d="M125 111h1v1h-1zM127 111h1v1h-1zM148 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M128 112h1v1h-1zM147 112h1v1h-1z" fill="#a43809" />
+<path d="M129 112h18v1h1v16h-20v-16h1z" fill="#e05010" />
+<path d="M132 117h3v1h-1v5h1v1h-3v-1h1v-5h-1zM137 117h1v1h-1zM140 117h1v5h-1zM142 117h1v5h-1zM136 118h1v6h-1zM138 118h1v6h-1zM141 122h1v2h-1z" class="tone-0" fill="#000000" />
+<path d="M136 117h1v1h-1zM138 117h1v1h-1zM141 121h1v1h-1zM140 122h1v1h-1zM142 122h1v1h-1z" fill="#a43809" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c17)"><g transform="translate(-10 3)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="150" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<path d="M154 111h1v1h-1zM175 111h1v1h-1zM177 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M155 112h1v1h-1zM174 112h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M156 112h18v1h1v16h-20v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M162 118h1v5h-1zM166 118h1v2h-1z" class="tone-459" fill="#70777a" />
+<path d="M157 117h1v1h-1zM161 117h1v1h-1zM163 117h1v1h-1zM167 117h1v1h-1zM157 120h1v1h-1zM159 120h1v1h-1zM167 120h1v1h-1zM159 123h1v1h-1zM161 123h1v1h-1zM163 123h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M158 117h2v1h-2zM162 117h1v1h-1zM165 117h2v1h-1v2h1v1h-1v3h-1zM169 117h3v1h-1v6h-1v-6h-1zM157 118h1v2h-1zM161 118h1v5h-1zM163 118h1v5h-1zM167 118h1v2h-1zM158 120h1v1h-1zM159 121h1v2h-1zM167 121h1v3h-1zM157 123h2v1h-2zM162 123h1v1h-1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c18)"><g transform="translate(-9 3)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="200" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<path d="M175 111h1v1h-1zM177 111h1v1h-1zM198 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M178 112h1v1h-1zM197 112h1v1h-1z" fill="#a43809" />
+<path d="M179 112h18v1h1v16h-20v-16h1z" fill="#e05010" />
+<path d="M181 117h2v1h-2zM185 117h1v1h-1zM188 117h2v1h-1v2h1v1h-1v3h-1zM192 117h3v1h-1v6h-1v-6h-1zM180 118h1v2h-1zM184 118h1v5h-1zM186 118h1v5h-1zM190 118h1v2h-1zM181 120h1v1h-1zM182 121h1v2h-1zM190 121h1v3h-1zM180 123h2v1h-2zM185 123h1v1h-1z" class="tone-0" fill="#000000" />
+<path d="M180 117h1v1h-1zM184 117h1v1h-1zM186 117h1v1h-1zM190 117h1v1h-1zM180 120h1v1h-1zM182 120h1v1h-1zM190 120h1v1h-1zM182 123h1v1h-1zM184 123h1v1h-1zM186 123h1v1h-1z" fill="#a43809" />
+<path d="M185 118h1v5h-1zM189 118h1v2h-1z" fill="#e05010" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c19)"><g transform="translate(-12 3)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="200" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<path d="M204 111h1v1h-1zM225 111h1v1h-1zM227 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M205 112h1v1h-1zM224 112h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M206 112h18v1h1v16h-20v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M209 117h1v1h-1zM211 117h1v1h-1zM213 117h1v1h-1zM218 121h1v1h-1zM213 123h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M210 117h1v1h-1zM214 117h2v1h-2zM217 117h1v5h1v-5h1v7h-1v-1h-1v1h-1zM209 118h1v6h-1zM211 118h1v6h-1zM213 118h1v2h1v1h-1v2h-1zM214 123h2v1h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c20)"><g transform="translate(-11 3)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="250" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<path d="M225 111h1v1h-1zM227 111h1v1h-1zM248 111h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M228 112h1v1h-1zM247 112h1v1h-1z" fill="#a43809" />
+<path d="M229 112h18v1h1v16h-20v-16h1z" fill="#e05010" />
+<path d="M233 117h1v1h-1zM237 117h2v1h-2zM240 117h1v5h1v-5h1v7h-1v-1h-1v1h-1zM232 118h1v6h-1zM234 118h1v6h-1zM236 118h1v2h1v1h-1v2h-1zM237 123h2v1h-2z" class="tone-0" fill="#000000" />
+<path d="M232 117h1v1h-1zM234 117h1v1h-1zM236 117h1v1h-1zM241 121h1v1h-1zM236 123h1v1h-1z" fill="#a43809" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c21)"><g transform="translate(240 -16)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M2 112h18v1h1v16h-20v-16h1z" class="tone-459" fill="#70777a" />
+<rect x="1" y="131" width="20" height="17" class="tone-459" fill="#70777a" />
+<path d="M6 137h1v5h-1zM14 137h1v2h-1z" class="tone-459" fill="#70777a" />
+<path d="M7 136h1v1h-1zM15 136h1v1h-1zM15 139h1v1h-1zM7 142h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M5 136h2v1h-1v5h1v1h-2zM9 136h3v1h-1v5h1v1h-3v-1h1v-5h-1zM13 136h2v1h-1v2h1v1h-1v3h-1zM7 137h1v5h-1zM15 137h1v2h-1zM15 140h1v3h-1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c22)"><g transform="translate(-23 4)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="24" y="131" width="20" height="17" fill="#e05010" />
+<path d="M25 112h18v1h1v16h-20v-16h1z" fill="#e05010" />
+<path d="M28 136h2v1h-1v5h1v1h-2zM32 136h3v1h-1v5h1v1h-3v-1h1v-5h-1zM36 136h2v1h-1v2h1v1h-1v3h-1zM30 137h1v5h-1zM38 137h1v2h-1zM38 140h1v3h-1z" class="tone-0" fill="#000000" />
+<path d="M30 136h1v1h-1zM38 136h1v1h-1zM38 139h1v1h-1zM30 142h1v1h-1z" fill="#a43809" />
+<path d="M29 137h1v5h-1zM37 137h1v2h-1z" fill="#e05010" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c23)"><g transform="translate(-30 4)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="55" y="131" width="20" height="17" class="tone-459" fill="#70777a" />
+<path d="M56 112h18v1h1v16h-20v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M62 137h1v2h-1zM66 137h1v5h-1zM70 137h1v2h-1z" class="tone-459" fill="#70777a" />
+<path d="M57 136h1v1h-1zM63 136h1v1h-1zM65 136h1v1h-1zM67 136h1v1h-1zM71 136h1v1h-1zM63 139h1v1h-1zM71 139h1v1h-1zM57 142h1v1h-1zM65 142h1v1h-1zM67 142h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M58 136h2v1h-2zM61 136h2v1h-1v2h1v1h-1v3h-1zM66 136h1v1h-1zM69 136h2v1h-1v2h1v1h-1v3h-1zM57 137h1v5h-1zM63 137h1v2h-1zM65 137h1v5h-1zM67 137h1v5h-1zM71 137h1v2h-1zM63 140h1v3h-1zM58 142h2v1h-2zM66 142h1v1h-1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c24)"><g transform="translate(-29 4)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="100" y="111" width="3" height="47" class="tone-145" fill="#20272a" />
+<rect x="78" y="131" width="20" height="17" fill="#e05010" />
+<path d="M79 112h18v1h1v16h-20v-16h1z" fill="#e05010" />
+<path d="M81 136h2v1h-2zM84 136h2v1h-1v2h1v1h-1v3h-1zM89 136h1v1h-1zM92 136h2v1h-1v2h1v1h-1v3h-1zM80 137h1v5h-1zM86 137h1v2h-1zM88 137h1v5h-1zM90 137h1v5h-1zM94 137h1v2h-1zM86 140h1v3h-1zM81 142h2v1h-2zM89 142h1v1h-1z" class="tone-0" fill="#000000" />
+<path d="M80 136h1v1h-1zM86 136h1v1h-1zM88 136h1v1h-1zM90 136h1v1h-1zM94 136h1v1h-1zM86 139h1v1h-1zM94 139h1v1h-1zM80 142h1v1h-1zM88 142h1v1h-1zM90 142h1v1h-1z" fill="#a43809" />
+<path d="M85 137h1v2h-1zM89 137h1v5h-1zM93 137h1v2h-1z" fill="#e05010" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c25)"><g transform="translate(-32 4)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="100" y="111" width="3" height="47" class="tone-145" fill="#20272a" />
+<rect x="105" y="131" width="20" height="17" class="tone-459" fill="#70777a" />
+<path d="M106 112h18v1h1v16h-20v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M112 137h1v5h-1z" class="tone-459" fill="#70777a" />
+<path d="M107 136h1v1h-1zM109 136h1v1h-1zM111 136h1v1h-1zM113 136h1v1h-1zM115 136h1v1h-1zM117 136h1v1h-1zM119 136h1v1h-1zM111 142h1v1h-1zM113 142h1v1h-1zM119 142h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M108 136h1v1h-1zM112 136h1v1h-1zM116 136h1v1h-1zM120 136h2v1h-2zM107 137h1v6h-1zM109 137h1v6h-1zM111 137h1v5h-1zM113 137h1v5h-1zM115 137h1v6h-1zM117 137h1v6h-1zM119 137h1v2h1v1h-1v2h-1zM112 142h1v1h-1zM120 142h2v1h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c26)"><g transform="translate(-31 4)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="150" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="150" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="128" y="131" width="20" height="17" fill="#e05010" />
+<path d="M129 112h18v1h1v16h-20v-16h1z" fill="#e05010" />
+<path d="M131 136h1v1h-1zM135 136h1v1h-1zM139 136h1v1h-1zM143 136h2v1h-2zM130 137h1v6h-1zM132 137h1v6h-1zM134 137h1v5h-1zM136 137h1v5h-1zM138 137h1v6h-1zM140 137h1v6h-1zM142 137h1v2h1v1h-1v2h-1zM135 142h1v1h-1zM143 142h2v1h-2z" class="tone-0" fill="#000000" />
+<path d="M130 136h1v1h-1zM132 136h1v1h-1zM134 136h1v1h-1zM136 136h1v1h-1zM138 136h1v1h-1zM140 136h1v1h-1zM142 136h1v1h-1zM134 142h1v1h-1zM136 142h1v1h-1zM142 142h1v1h-1z" fill="#a43809" />
+<path d="M135 137h1v5h-1z" fill="#e05010" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c27)"><g transform="translate(-34 4)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="150" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="150" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="155" y="131" width="20" height="17" class="tone-459" fill="#70777a" />
+<path d="M156 112h18v1h1v16h-20v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M170 137h1v5h-1z" class="tone-459" fill="#70777a" />
+<path d="M161 136h1v1h-1zM163 136h1v1h-1zM165 136h1v1h-1zM169 136h1v1h-1zM171 136h1v1h-1zM169 142h1v1h-1zM171 142h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M157 136h3v1h-1v5h1v1h-3v-1h1v-5h-1zM162 136h1v1h-1zM166 136h2v1h-2zM170 136h1v1h-1zM161 137h1v6h-1zM163 137h1v6h-1zM165 137h1v2h1v1h-1v3h-1zM169 137h1v5h-1zM171 137h1v5h-1zM170 142h1v1h-1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c28)"><g transform="translate(-33 4)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="200" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="200" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="178" y="131" width="20" height="17" fill="#e05010" />
+<path d="M179 112h18v1h1v16h-20v-16h1z" fill="#e05010" />
+<path d="M180 136h3v1h-1v5h1v1h-3v-1h1v-5h-1zM185 136h1v1h-1zM189 136h2v1h-2zM193 136h1v1h-1zM184 137h1v6h-1zM186 137h1v6h-1zM188 137h1v2h1v1h-1v3h-1zM192 137h1v5h-1zM194 137h1v5h-1zM193 142h1v1h-1z" class="tone-0" fill="#000000" />
+<path d="M184 136h1v1h-1zM186 136h1v1h-1zM188 136h1v1h-1zM192 136h1v1h-1zM194 136h1v1h-1zM192 142h1v1h-1zM194 142h1v1h-1z" fill="#a43809" />
+<path d="M193 137h1v5h-1z" fill="#e05010" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c29)"><g transform="translate(-36 4)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="200" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="200" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="205" y="131" width="20" height="17" class="tone-459" fill="#70777a" />
+<path d="M206 112h18v1h1v16h-20v-16h1z" class="tone-459" fill="#70777a" />
+<path d="M212 137h1v2h-1z" class="tone-459" fill="#70777a" />
+<path d="M207 136h1v1h-1zM211 136h1v1h-1zM213 136h1v1h-1zM219 136h1v1h-1zM207 139h1v1h-1zM209 139h1v1h-1zM216 140h1v1h-1zM215 141h1v1h-1zM217 141h1v1h-1zM209 142h1v1h-1zM219 142h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M208 136h2v1h-2zM212 136h1v1h-1zM215 136h1v5h-1zM217 136h1v5h-1zM220 136h2v1h-2zM207 137h1v2h-1zM211 137h1v2h1v-2h1v6h-1v-3h-1v3h-1zM219 137h1v2h1v1h-1v2h-1zM208 139h1v1h-1zM209 140h1v2h-1zM216 141h1v2h-1zM207 142h2v1h-2zM220 142h2v1h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c30)"><g transform="translate(-35 4)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="250" y="111" width="3" height="29" class="tone-145" fill="#20272a" />
+<rect x="250" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="228" y="131" width="20" height="17" fill="#e05010" />
+<path d="M229 112h18v1h1v16h-20v-16h1z" fill="#e05010" />
+<path d="M231 136h2v1h-2zM235 136h1v1h-1zM238 136h1v5h-1zM240 136h1v5h-1zM243 136h2v1h-2zM230 137h1v2h-1zM234 137h1v2h1v-2h1v6h-1v-3h-1v3h-1zM242 137h1v2h1v1h-1v2h-1zM231 139h1v1h-1zM232 140h1v2h-1zM239 141h1v2h-1zM230 142h2v1h-2zM243 142h2v1h-2z" class="tone-0" fill="#000000" />
+<path d="M230 136h1v1h-1zM234 136h1v1h-1zM236 136h1v1h-1zM242 136h1v1h-1zM230 139h1v1h-1zM232 139h1v1h-1zM239 140h1v1h-1zM238 141h1v1h-1zM240 141h1v1h-1zM232 142h1v1h-1zM242 142h1v1h-1z" fill="#a43809" />
+<path d="M235 137h1v2h-1z" fill="#e05010" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c31)"><g transform="translate(216 -15)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="1" y="131" width="20" height="17" class="tone-459" fill="#70777a" />
+<path d="M1 166h1v1h-1zM20 166h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M1 150h20v16h-1v1h-18v-1h-1z" class="tone-459" fill="#70777a" />
+<path d="M3 155h1v1h-1zM15 155h1v1h-1zM11 161h1v1h-1zM15 161h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M4 155h2v1h-2zM7 155h3v1h-1v5h1v1h-3v-1h1v-5h-1zM11 155h1v6h-1zM16 155h2v1h-2zM3 156h1v2h1v1h-1v3h-1zM15 156h1v2h1v1h-1v2h-1zM12 161h2v1h-2zM16 161h2v1h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c32)"><g transform="translate(217 -15)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="24" y="131" width="20" height="17" fill="#e05010" />
+<path d="M24 166h1v1h-1zM43 166h1v1h-1z" fill="#a43809" />
+<path d="M24 150h20v16h-1v1h-18v-1h-1z" fill="#e05010" />
+<path d="M27 155h2v1h-2zM30 155h3v1h-1v5h1v1h-3v-1h1v-5h-1zM34 155h1v6h-1zM39 155h2v1h-2zM26 156h1v2h1v1h-1v3h-1zM38 156h1v2h1v1h-1v2h-1zM35 161h2v1h-2zM39 161h2v1h-2z" class="tone-0" fill="#000000" />
+<path d="M26 155h1v1h-1zM38 155h1v1h-1zM34 161h1v1h-1zM38 161h1v1h-1z" fill="#a43809" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c33)"><g transform="translate(-54 5)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="55" y="131" width="20" height="17" class="tone-459" fill="#70777a" />
+<rect x="55" y="150" width="20" height="17" class="tone-459" fill="#70777a" />
+<path d="M57 155h1v1h-1zM69 155h1v1h-1zM65 161h1v1h-1zM69 161h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M58 155h2v1h-2zM61 155h3v1h-1v5h1v1h-3v-1h1v-5h-1zM65 155h1v6h-1zM70 155h2v1h-2zM57 156h1v2h1v1h-1v3h-1zM69 156h1v2h1v1h-1v2h-1zM66 161h2v1h-2zM70 161h2v1h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c34)"><g transform="translate(-53 5)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="100" y="111" width="3" height="47" class="tone-145" fill="#20272a" />
+<rect x="100" y="159" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="78" y="131" width="20" height="17" fill="#e05010" />
+<rect x="78" y="150" width="20" height="17" fill="#e05010" />
+<path d="M81 155h2v1h-2zM84 155h3v1h-1v5h1v1h-3v-1h1v-5h-1zM88 155h1v6h-1zM93 155h2v1h-2zM80 156h1v2h1v1h-1v3h-1zM92 156h1v2h1v1h-1v2h-1zM89 161h2v1h-2zM93 161h2v1h-2z" class="tone-0" fill="#000000" />
+<path d="M80 155h1v1h-1zM92 155h1v1h-1zM88 161h1v1h-1zM92 161h1v1h-1z" fill="#a43809" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c35)"><g transform="translate(-56 5)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="100" y="111" width="3" height="47" class="tone-145" fill="#20272a" />
+<rect x="100" y="159" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="105" y="131" width="20" height="17" class="tone-459" fill="#70777a" />
+<path d="M105 166h1v1h-1zM124 166h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M105 150h20v16h-1v1h-18v-1h-1z" class="tone-459" fill="#70777a" />
+<path d="M110 156h1v2h-1z" class="tone-459" fill="#70777a" />
+<path d="M109 155h1v1h-1zM111 155h1v1h-1zM113 161h1v1h-1zM117 161h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M110 155h1v1h-1zM113 155h1v6h-1zM117 155h1v6h-1zM109 156h1v2h1v-2h1v6h-1v-3h-1v3h-1zM114 161h2v1h-2zM118 161h2v1h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c36)"><g transform="translate(-55 5)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="150" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="128" y="131" width="20" height="17" fill="#e05010" />
+<path d="M128 166h1v1h-1zM147 166h1v1h-1z" fill="#a43809" />
+<path d="M128 150h20v16h-1v1h-18v-1h-1z" fill="#e05010" />
+<path d="M133 155h1v1h-1zM136 155h1v6h-1zM140 155h1v6h-1zM132 156h1v2h1v-2h1v6h-1v-3h-1v3h-1zM137 161h2v1h-2zM141 161h2v1h-2z" class="tone-0" fill="#000000" />
+<path d="M132 155h1v1h-1zM134 155h1v1h-1zM136 161h1v1h-1zM140 161h1v1h-1z" fill="#a43809" />
+<path d="M133 156h1v2h-1z" fill="#e05010" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c37)"><g transform="translate(-58 5)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="150" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="155" y="131" width="20" height="17" class="tone-459" fill="#70777a" />
+<path d="M155 166h1v1h-1zM174 166h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M155 150h20v16h-1v1h-18v-1h-1z" class="tone-459" fill="#70777a" />
+<path d="M158 156h1v5h-1zM162 156h1v2h-1z" class="tone-459" fill="#70777a" />
+<path d="M157 155h1v1h-1zM159 155h1v1h-1zM163 155h1v1h-1zM169 155h1v1h-1zM163 158h1v1h-1zM169 158h1v1h-1zM171 158h1v1h-1zM157 161h1v1h-1zM159 161h1v1h-1zM171 161h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M158 155h1v1h-1zM161 155h2v1h-1v2h1v1h-1v3h-1zM165 155h3v1h-1v6h-1v-6h-1zM170 155h2v1h-2zM157 156h1v5h-1zM159 156h1v5h-1zM163 156h1v2h-1zM169 156h1v2h-1zM170 158h1v1h-1zM171 159h1v2h-1zM158 161h1v1h-1zM169 161h2v1h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c38)"><g transform="translate(-57 5)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="200" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="178" y="131" width="20" height="17" fill="#e05010" />
+<path d="M178 166h1v1h-1zM197 166h1v1h-1z" fill="#a43809" />
+<path d="M178 150h20v16h-1v1h-18v-1h-1z" fill="#e05010" />
+<path d="M181 155h1v1h-1zM184 155h2v1h-1v2h1v1h-1v3h-1zM188 155h3v1h-1v6h-1v-6h-1zM193 155h2v1h-2zM180 156h1v5h-1zM182 156h1v5h-1zM186 156h1v2h-1zM192 156h1v2h-1zM193 158h1v1h-1zM194 159h1v2h-1zM181 161h1v1h-1zM192 161h2v1h-2z" class="tone-0" fill="#000000" />
+<path d="M180 155h1v1h-1zM182 155h1v1h-1zM186 155h1v1h-1zM192 155h1v1h-1zM186 158h1v1h-1zM192 158h1v1h-1zM194 158h1v1h-1zM180 161h1v1h-1zM182 161h1v1h-1zM194 161h1v1h-1z" fill="#a43809" />
+<path d="M181 156h1v5h-1zM185 156h1v2h-1z" fill="#e05010" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c39)"><g transform="translate(-60 5)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="200" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="205" y="131" width="20" height="17" class="tone-459" fill="#70777a" />
+<path d="M205 166h1v1h-1zM224 166h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M205 150h20v16h-1v1h-18v-1h-1z" class="tone-459" fill="#70777a" />
+<path d="M212 156h1v5h-1zM216 156h1v2h-1zM220 156h1v5h-1z" class="tone-459" fill="#70777a" />
+<path d="M211 155h1v1h-1zM213 155h1v1h-1zM215 155h1v1h-1zM217 155h1v1h-1zM221 155h1v1h-1zM207 161h1v1h-1zM211 161h1v1h-1zM213 161h1v1h-1zM221 161h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M207 155h1v6h-1zM212 155h1v1h-1zM216 155h1v1h-1zM219 155h2v1h-1v5h1v1h-2zM211 156h1v5h-1zM213 156h1v5h-1zM215 156h1v2h1v-2h1v6h-1v-3h-1v3h-1zM221 156h1v5h-1zM208 161h2v1h-2zM212 161h1v1h-1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c40)"><g transform="translate(-59 5)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="250" y="141" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="228" y="131" width="20" height="17" fill="#e05010" />
+<path d="M228 166h1v1h-1zM247 166h1v1h-1z" fill="#a43809" />
+<path d="M228 150h20v16h-1v1h-18v-1h-1z" fill="#e05010" />
+<path d="M230 155h1v6h-1zM235 155h1v1h-1zM239 155h1v1h-1zM242 155h2v1h-1v5h1v1h-2zM234 156h1v5h-1zM236 156h1v5h-1zM238 156h1v2h1v-2h1v6h-1v-3h-1v3h-1zM244 156h1v5h-1zM231 161h2v1h-2zM235 161h1v1h-1z" class="tone-0" fill="#000000" />
+<path d="M234 155h1v1h-1zM236 155h1v1h-1zM238 155h1v1h-1zM240 155h1v1h-1zM244 155h1v1h-1zM230 161h1v1h-1zM234 161h1v1h-1zM236 161h1v1h-1zM244 161h1v1h-1z" fill="#a43809" />
+<path d="M235 156h1v5h-1zM239 156h1v2h-1zM243 156h1v5h-1z" fill="#e05010" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c41)"><g transform="translate(138 -14)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M55 185h1v1h-1zM74 185h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M55 169h20v16h-1v1h-18v-1h-1z" class="tone-459" fill="#70777a" />
+<rect x="55" y="150" width="20" height="17" class="tone-459" fill="#70777a" />
+<path d="M65 174h1v1h-1zM69 174h1v1h-1zM58 176h1v1h-1zM65 177h1v1h-1zM67 177h1v1h-1zM67 180h1v1h-1zM69 180h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M57 174h1v1h1v-1h1v7h-1v-5h-1v5h-1zM61 174h3v1h-1v5h1v1h-3v-1h1v-5h-1zM66 174h2v1h-2zM70 174h2v1h-2zM65 175h1v2h-1zM69 175h1v5h-1zM66 177h1v1h-1zM67 178h1v2h-1zM65 180h2v1h-2zM70 180h2v1h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- playlist normal popup item -->
+<g clip-path="url(#playlist-c42)"><g transform="translate(139 -14)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M78 185h1v1h-1zM97 185h1v1h-1z" fill="#a43809" />
+<path d="M78 169h20v16h-1v1h-18v-1h-1z" fill="#e05010" />
+<rect x="100" y="159" width="3" height="24" class="tone-333" fill="#50575a" />
+<rect x="78" y="150" width="20" height="17" fill="#e05010" />
+<path d="M80 174h1v1h1v-1h1v7h-1v-5h-1v5h-1zM84 174h3v1h-1v5h1v1h-3v-1h1v-5h-1zM89 174h2v1h-2zM93 174h2v1h-2zM88 175h1v2h-1zM92 175h1v5h-1zM89 177h1v1h-1zM90 178h1v2h-1zM88 180h2v1h-2zM93 180h2v1h-2z" class="tone-0" fill="#000000" />
+<path d="M88 174h1v1h-1zM92 174h1v1h-1zM81 176h1v1h-1zM88 177h1v1h-1zM90 177h1v1h-1zM90 180h1v1h-1zM92 180h1v1h-1z" fill="#a43809" />
+</g></g>
+<!-- playlist normal list-scroll thumb; library normal library thumb -->
+<g clip-path="url(#playlist-c43)"><g transform="translate(188 101)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M13 72h112v1h-112z" class="tone-145" fill="#20272a" />
+<path d="M52 53h1v1h-1zM59 53h1v1h-1zM61 53h1v1h-1zM52 70h1v1h-1zM59 70h1v1h-1zM61 70h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M53 54h1v1h-1zM58 54h1v1h-1zM53 69h1v1h-1zM58 69h1v1h-1zM1 72h10v2h114v35h-124z" class="tone-333" fill="#50575a" />
+<path d="M54 54h4v1h1v14h-1v1h-4v-1h-1v-14h1z" class="tone-459" fill="#70777a" />
+<path d="M55 61h2v2h-2z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal list-scroll thumb; library normal library thumb -->
+<g clip-path="url(#playlist-c44)"><g transform="translate(189 101)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M13 72h112v1h-112z" class="tone-145" fill="#20272a" />
+<path d="M59 53h1v1h-1zM61 53h1v1h-1zM68 53h1v1h-1zM59 70h1v1h-1zM61 70h1v1h-1zM68 70h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M1 72h10v2h114v35h-124z" class="tone-333" fill="#50575a" />
+<path d="M62 54h1v1h-1zM67 54h1v1h-1zM62 69h1v1h-1zM67 69h1v1h-1z" class="tone-459" fill="#70777a" />
+<path d="M63 54h4v1h1v14h-1v1h-4v-1h-1v-14h1z" class="tone-584" fill="#90979a" />
+<path d="M64 61h2v2h-2z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- shade_bars.playlist right -->
+<g clip-path="url(#playlist-c45)"><g transform="translate(-99 132)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M118 46h1v6h-1z" class="tone-0" fill="#000000" />
+<path d="M117 46h1v1h-1zM117 51h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M26 40h100v1h-100zM127 40h25v1h-25zM99 46h18v1h1v4h-1v1h-18z" class="tone-145" fill="#20272a" />
+<path d="M150 42h1v1h-1zM118 45h1v1h-1zM150 50h1v1h-1zM118 52h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M99 43h49v12h-49v-2h20v-8h-20z" class="tone-333" fill="#50575a" />
+<path d="M129 45h7v1h-7zM139 45h7v1h-7zM128 46h1v7h-1zM136 46h1v7h-1zM138 46h1v7h-1zM146 46h1v7h-1zM129 53h7v1h-7zM139 53h7v1h-7z" class="tone-0" fill="#000000" />
+<path d="M128 45h1v1h-1zM136 45h1v1h-1zM138 45h1v1h-1zM146 45h1v1h-1zM122 47h3v1h-3zM122 49h3v1h-3zM122 51h3v1h-3zM128 53h1v1h-1zM136 53h1v1h-1zM138 53h1v1h-1zM146 53h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M122 45h3v1h-3zM122 53h3v1h-3z" class="tone-247" fill="#3b4143" />
+<path d="M129 46h1v1h-1zM135 46h1v1h-1zM139 46h1v1h-1zM145 46h1v1h-1zM129 52h1v1h-1zM135 52h1v1h-1zM139 52h1v1h-1zM145 52h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M130 46h5v1h1v5h-1v1h-5v-1h-1v-5h1zM140 46h5v1h-2v1h-1v-1h-2zM139 47h1v2h1v1h-1v2h-1zM145 47h1v5h-1v-2h-1v-1h1zM142 51h1v1h2v1h-5v-1h2z" class="tone-459" fill="#70777a" />
+<path d="M141 47h1v1h-1zM143 47h1v1h-1zM140 48h1v1h-1zM144 48h1v1h-1zM140 50h1v1h-1zM144 50h1v1h-1zM141 51h1v1h-1zM143 51h1v1h-1z" class="tone-610" fill="#979da0" />
+<path d="M140 47h1v1h-1zM144 47h1v1h-1zM142 48h1v1h-1zM141 49h1v1h-1zM143 49h1v1h-1zM142 50h1v1h-1zM140 51h1v1h-1zM144 51h1v1h-1z" class="tone-692" fill="#acb3b5" />
+<path d="M141 48h1v1h-1zM143 48h1v1h-1zM142 49h1v1h-1zM141 50h1v1h-1zM143 50h1v1h-1z" class="tone-898" fill="#e0e7ea" />
+<path d="M132 48h1v1h-1zM131 49h1v1h-1zM133 49h1v1h-1zM130 50h1v1h-1zM134 50h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M132 49h1v1h1v1h-3v-1h1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- shade_bars.playlist right -->
+<g clip-path="url(#playlist-c46)"><g transform="translate(-47 117)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M118 61h1v6h-1z" class="tone-0" fill="#000000" />
+<path d="M117 61h1v1h-1zM117 66h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M99 61h18v1h1v4h-1v1h-18zM13 72h112v1h-112zM126 72h130v1h-130z" class="tone-145" fill="#20272a" />
+<path d="M118 60h1v1h-1zM118 67h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M99 58h49v12h-49v-2h20v-8h-20zM1 72h10v2h114v35h-124zM258 72h4v2h6v-2h7v37h-149v-35h132z" class="tone-333" fill="#50575a" />
+<path d="M129 60h7v1h-7zM139 60h7v1h-7zM128 61h1v7h-1zM136 61h1v7h-1zM138 61h1v7h-1zM146 61h1v7h-1zM129 68h7v1h-7zM139 68h7v1h-7z" class="tone-0" fill="#000000" />
+<path d="M128 60h1v1h-1zM136 60h1v1h-1zM138 60h1v1h-1zM146 60h1v1h-1zM122 62h3v1h-3zM122 64h3v1h-3zM122 66h3v1h-3zM128 68h1v1h-1zM136 68h1v1h-1zM138 68h1v1h-1zM146 68h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M122 60h3v1h-3zM122 68h3v1h-3z" class="tone-247" fill="#3b4143" />
+<path d="M129 61h1v1h-1zM135 61h1v1h-1zM139 61h1v1h-1zM145 61h1v1h-1zM129 67h1v1h-1zM135 67h1v1h-1zM139 67h1v1h-1zM145 67h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M130 61h5v1h1v5h-1v1h-5v-1h-1v-5h1zM140 61h5v1h-2v1h-1v-1h-2zM139 62h1v2h1v1h-1v2h-1zM145 62h1v5h-1v-2h-1v-1h1zM142 66h1v1h2v1h-5v-1h2z" class="tone-459" fill="#70777a" />
+<path d="M141 62h1v1h-1zM143 62h1v1h-1zM140 63h1v1h-1zM144 63h1v1h-1zM140 65h1v1h-1zM144 65h1v1h-1zM141 66h1v1h-1zM143 66h1v1h-1z" class="tone-610" fill="#979da0" />
+<path d="M140 62h1v1h-1zM144 62h1v1h-1zM142 63h1v1h-1zM141 64h1v1h-1zM143 64h1v1h-1zM142 65h1v1h-1zM140 66h1v1h-1zM144 66h1v1h-1z" class="tone-692" fill="#acb3b5" />
+<path d="M141 63h1v1h-1zM143 63h1v1h-1zM142 64h1v1h-1zM141 65h1v1h-1zM143 65h1v1h-1z" class="tone-898" fill="#e0e7ea" />
+<path d="M132 63h1v1h-1zM131 64h1v1h-1zM133 64h1v1h-1zM130 65h1v1h-1zM134 65h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M132 64h1v1h1v1h-3v-1h1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- shade_bars.playlist left -->
+<g clip-path="url(#playlist-c47)"><g transform="translate(32 132)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M75 46h1v6h-1z" class="tone-0" fill="#000000" />
+<path d="M76 46h1v1h-1zM76 51h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M26 40h100v1h-100zM77 46h20v6h-20v-1h-1v-4h1z" class="tone-145" fill="#20272a" />
+<path d="M70 42h1v1h-1zM75 45h1v1h-1zM70 50h1v1h-1zM75 52h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M73 43h24v2h-22v8h22v2h-24z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- shade_bars.playlist fill -->
+<g clip-path="url(#playlist-c48)"><g transform="translate(59 117)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="72" y="61" width="25" height="6" class="tone-145" fill="#20272a" />
+<path d="M13 72h112v1h-112z" class="tone-145" fill="#20272a" />
+<path d="M72 58h25v2h-25zM72 68h25v2h-25zM1 72h10v2h114v35h-124z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal image normal; library normal image normal; plugin normal image normal -->
+<g clip-path="url(#playlist-c49)"><g transform="translate(158 160)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M12 19h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M13 19h12v1h-12zM26 19h100v1h-100z" class="tone-145" fill="#20272a" />
+<path d="M11 18h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M1 1h24v2h-21v1h21v1h-21v1h21v1h-21v1h21v1h-21v1h21v1h-21v1h21v6h-14v2h-10zM26 1h100v2h-31v1h31v1h-31v1h31v1h-31v1h31v1h-31v1h31v1h-31v1h31v6h-100v-6h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal image normal; library normal image normal; plugin normal image normal -->
+<g clip-path="url(#playlist-c50)"><g transform="translate(58 160)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="127" y="12" width="25" height="6" class="tone-333" fill="#50575a" />
+<path d="M26 19h100v1h-100zM127 19h25v1h-25zM153 19h5v1h-5z" class="tone-145" fill="#20272a" />
+<path d="M26 1h100v2h-31v1h31v1h-31v1h31v1h-31v1h31v1h-31v1h31v1h-31v1h31v6h-100v-6h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32zM153 1h24v19h-7v-2h-6v2h-4v-2h-7v-6h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal image normal; library normal image normal; plugin normal image normal -->
+<g clip-path="url(#playlist-c51)"><g transform="translate(59 160)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="179" y="2" width="25" height="35" class="tone-333" fill="#50575a" />
+<rect x="127" y="12" width="25" height="6" class="tone-333" fill="#50575a" />
+<path d="M165 18h4v1h-4z" class="tone-0" fill="#000000" />
+<path d="M158 19h1v1h-1zM165 19h1v1h-1zM168 19h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M127 19h25v1h-25zM153 19h5v1h-5zM166 19h2v1h-2z" class="tone-145" fill="#20272a" />
+<path d="M159 18h1v1h-1zM164 18h1v1h-1zM169 18h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M153 1h24v19h-7v-2h-6v2h-4v-2h-7v-6h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal image inactive; library normal image inactive; plugin normal image inactive -->
+<g clip-path="url(#playlist-c52)"><g transform="translate(239 139)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="1" y="42" width="10" height="29" class="tone-333" fill="#50575a" />
+<path d="M12 40h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M13 40h12v1h-12zM26 40h100v1h-100z" class="tone-145" fill="#20272a" />
+<path d="M11 39h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M1 22h24v2h-21v1h21v1h-21v1h21v1h-21v1h21v1h-21v1h21v1h-21v1h21v6h-14v2h-10zM26 22h100v2h-31v1h31v1h-31v1h31v1h-31v1h31v1h-31v1h31v1h-31v1h31v6h-100v-6h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal image inactive; library normal image inactive; plugin normal image inactive -->
+<g clip-path="url(#playlist-c53)"><g transform="translate(-127 155)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="127" y="33" width="25" height="6" class="tone-333" fill="#50575a" />
+<path d="M26 40h100v1h-100zM127 40h25v1h-25zM153 40h5v1h-5z" class="tone-145" fill="#20272a" />
+<path d="M150 42h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M26 22h100v2h-31v1h31v1h-31v1h31v1h-31v1h31v1h-31v1h31v1h-31v1h31v6h-100v-6h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32v-1h32v-1h-32zM153 22h24v19h-7v-2h-6v2h-4v-2h-7v-6h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- playlist normal image inactive; library normal image inactive; plugin normal image inactive -->
+<g clip-path="url(#playlist-c54)"><g transform="translate(-126 155)"><path d="M0 0h179v1h25v-1h1v1h75v1h-75v35h75v149h-182v-17h-20v17h-3v-17h-20v17h-55v-74h1v17h20v-17h1v-1h-1v1h-20v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="179" y="2" width="25" height="35" class="tone-333" fill="#50575a" />
+<rect x="127" y="33" width="25" height="6" class="tone-333" fill="#50575a" />
+<path d="M165 39h4v1h-4z" class="tone-0" fill="#000000" />
+<path d="M158 40h1v1h-1zM165 40h1v1h-1zM168 40h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M127 40h25v1h-25zM153 40h5v1h-5zM166 40h2v1h-2z" class="tone-145" fill="#20272a" />
+<path d="M159 39h1v1h-1zM164 39h1v1h-1zM169 39h1v1h-1zM158 42h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M153 22h24v19h-7v-2h-6v2h-4v-2h-7v-6h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1v-1h1v-1h-1z" class="tone-333" fill="#50575a" />
+</g></g>
+</svg>

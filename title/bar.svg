@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="14" viewBox="0 0 280 14">
+<defs>
+<clipPath id="title-bar-c0"><rect x="0" y="0" width="1" height="14" /></clipPath>
+<clipPath id="title-bar-c1"><rect x="3" y="0" width="1" height="14" /></clipPath>
+<clipPath id="title-bar-c2"><rect x="6" y="0" width="1" height="14" /></clipPath>
+<clipPath id="title-bar-c3"><rect x="9" y="0" width="1" height="14" /></clipPath>
+<clipPath id="title-bar-c4"><rect x="12" y="0" width="1" height="14" /></clipPath>
+<clipPath id="title-bar-c5"><rect x="15" y="0" width="1" height="14" /></clipPath>
+<clipPath id="title-bar-c6"><rect x="18" y="0" width="1" height="14" /></clipPath>
+<clipPath id="title-bar-c7"><rect x="21" y="0" width="1" height="14" /></clipPath>
+</defs>
+<!-- bars.title left -->
+<g clip-path="url(#title-bar-c0)"><g transform="translate(-27 0)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1zM19 0h7v1h-7zM19 8h7v2h-7z" class="tone-0" fill="#000000" />
+<path d="M26 0h1v1h-1zM26 8h1v2h-1z" class="tone-235" fill="#383e40" />
+<path d="M25 1h1v1h-1zM25 7h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M20 1h5v1h1v5h-1v1h-5v-1h-1v-5h1z" class="tone-459" fill="#70777a" />
+<path d="M25 10h1v1h-1z" fill="#a43809" />
+<path d="M20 10h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<rect x="28" y="1" width="273" height="13" class="tone-333" fill="#50575a" />
+<g><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-898-stroke" stroke="#e0e7ea" /></g>
+<g transform="translate(0 9)"><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-0-stroke" stroke="#000000" /></g>
+</g></g>
+<!-- bars.title left_buttons; bars.title title_left; bars.title title_back; bars.title title_right; bars.title right_buttons -->
+<g clip-path="url(#title-bar-c1)"><g transform="translate(-40 0)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1z" class="tone-0" fill="#000000" />
+<rect x="28" y="1" width="273" height="13" class="tone-333" fill="#50575a" />
+<path d="M41 4h1v7h-1z" class="tone-0" fill="#000000" />
+<path d="M41 3h1v1h-1zM45 3h109v1h-109zM45 5h109v1h-109zM45 7h109v1h-109zM45 9h109v1h-109zM41 11h1v1h-1zM45 11h109v1h-109z" class="tone-235" fill="#383e40" />
+</g></g>
+<!-- bars.title left_fill; bars.title right_fill -->
+<g clip-path="url(#title-bar-c2)"><g transform="translate(-39 0)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1z" class="tone-0" fill="#000000" />
+<rect x="28" y="1" width="273" height="13" class="tone-333" fill="#50575a" />
+<path d="M45 3h109v1h-109zM45 5h109v1h-109zM45 7h109v1h-109zM45 9h109v1h-109zM45 11h109v1h-109z" class="tone-235" fill="#383e40" />
+</g></g>
+<!-- bars.title right -->
+<g clip-path="url(#title-bar-c3)"><g transform="translate(-292 0)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1z" class="tone-0" fill="#000000" />
+<rect x="28" y="1" width="273" height="13" class="tone-333" fill="#50575a" />
+<path d="M299 4h1v7h-1z" class="tone-0" fill="#000000" />
+<path d="M299 3h1v1h-1zM299 11h1v1h-1z" class="tone-235" fill="#383e40" />
+</g></g>
+<!-- bars.title left -->
+<g clip-path="url(#title-bar-c4)"><g transform="translate(-15 -15)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1z" class="tone-0" fill="#000000" />
+<path d="M26 17h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M25 16h1v1h-1z" fill="#a43809" />
+<path d="M20 10h5v1h1v5h-1v1h-5v-1h-1v-5h1z" fill="#e05010" />
+<rect x="28" y="1" width="273" height="13" class="tone-333" fill="#50575a" />
+<rect x="28" y="16" width="273" height="13" class="tone-333" fill="#50575a" />
+<rect x="28" y="30" width="273" height="12" class="tone-333" fill="#50575a" />
+<g transform="translate(0 9)"><path d="M20.2 2.2L24.8 6.8M24.8 2.2L20.2 6.8" fill="none" stroke-width="1.3" class="tone-0-stroke" stroke="#000000" /></g>
+</g></g>
+<!-- bars.title left_buttons; bars.title title_left; bars.title title_back; bars.title title_right; bars.title right_buttons -->
+<g clip-path="url(#title-bar-c5)"><g transform="translate(-28 -15)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1z" class="tone-0" fill="#000000" />
+<rect x="28" y="1" width="273" height="13" class="tone-333" fill="#50575a" />
+<rect x="28" y="16" width="273" height="13" class="tone-333" fill="#50575a" />
+<rect x="28" y="30" width="273" height="12" class="tone-333" fill="#50575a" />
+<path d="M41 19h1v7h-1z" class="tone-0" fill="#000000" />
+<path d="M41 18h1v1h-1zM45 18h109v1h-109zM45 20h109v1h-109zM45 22h109v1h-109zM45 24h109v1h-109zM41 26h1v1h-1zM45 26h109v1h-109z" class="tone-235" fill="#383e40" />
+</g></g>
+<!-- bars.title left_fill; bars.title right_fill -->
+<g clip-path="url(#title-bar-c6)"><g transform="translate(-27 -15)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1z" class="tone-0" fill="#000000" />
+<rect x="28" y="1" width="273" height="13" class="tone-333" fill="#50575a" />
+<rect x="28" y="16" width="273" height="13" class="tone-333" fill="#50575a" />
+<rect x="28" y="30" width="273" height="12" class="tone-333" fill="#50575a" />
+<path d="M45 18h109v1h-109zM45 20h109v1h-109zM45 22h109v1h-109zM45 24h109v1h-109zM45 26h109v1h-109z" class="tone-235" fill="#383e40" />
+</g></g>
+<!-- bars.title right -->
+<g clip-path="url(#title-bar-c7)"><g transform="translate(-280 -15)"><path d="M27 0h277v43h24v-43h16v44h-40v43h-304v-51h1v7h15v-7h-6v-1h7v8h9v-7h-8v-1h-1v-7h1v-2h-1v-7h1v-1h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1z" class="tone-0" fill="#000000" />
+<rect x="28" y="1" width="273" height="13" class="tone-333" fill="#50575a" />
+<rect x="28" y="16" width="273" height="13" class="tone-333" fill="#50575a" />
+<rect x="28" y="30" width="273" height="12" class="tone-333" fill="#50575a" />
+<path d="M299 19h1v7h-1z" class="tone-0" fill="#000000" />
+<path d="M299 18h1v1h-1zM299 26h1v1h-1z" class="tone-235" fill="#383e40" />
+</g></g>
+</svg>

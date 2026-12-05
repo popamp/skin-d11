@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="22" viewBox="0 0 280 22">
+<defs>
+<clipPath id="controls-position-c0"><rect x="0" y="0" width="248" height="10" /></clipPath>
+<clipPath id="controls-position-c1"><rect x="250" y="0" width="29" height="10" /></clipPath>
+<clipPath id="controls-position-c2"><rect x="0" y="12" width="29" height="10" /></clipPath>
+</defs>
+<!-- main normal slider position track; library normal image normal -->
+<g clip-path="url(#controls-position-c0)"><g transform="translate(0 0)"><path d="M249 0h27v1h-27zM248 1h1v8h-1zM1 2h245v1h-245zM0 3h1v4h-1zM246 3h1v4h-1zM1 7h245v1h-245zM249 9h27v1h-27z" class="tone-0" fill="#000000" />
+<path d="M1 3h1v1h-1zM245 3h1v1h-1zM1 6h1v1h-1zM245 6h1v1h-1z" class="tone-94" fill="#141a1c" />
+<path d="M2 3h243v1h1v2h-1v1h-243v-1h-1v-2h1z" class="tone-145" fill="#20272a" />
+<path d="M248 0h1v1h-1zM0 2h1v1h-1zM246 2h1v1h-1zM0 7h1v1h-1zM246 7h1v1h-1zM248 9h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M0 0h248v10h-248v-2h247v-6h-247zM249 1h1v1h-1zM249 8h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M250 1h25v1h1v6h-1v1h-25v-1h-1v-6h1z" class="tone-459" fill="#70777a" />
+</g></g>
+<!-- main normal slider position thumb; library normal slider position thumb; main bar slider position thumb -->
+<g clip-path="url(#controls-position-c1)"><g transform="translate(2 0)"><path d="M249 0h27v1h-27zM248 1h1v8h-1zM276 1h1v8h-1zM278 1h1v8h-1zM246 3h1v4h-1zM249 9h27v1h-27z" class="tone-0" fill="#000000" />
+<path d="M248 0h1v1h-1zM276 0h1v1h-1zM278 0h1v1h-1zM246 2h1v1h-1zM246 7h1v1h-1zM248 9h1v1h-1zM276 9h1v1h-1zM278 9h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M0 0h248v10h-248v-2h247v-6h-247zM249 1h1v1h-1zM275 1h1v1h-1zM249 8h1v1h-1zM275 8h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M250 1h25v1h1v6h-1v1h-25v-1h-1v-6h1z" class="tone-459" fill="#70777a" />
+<path d="M277 0h1v10h-1z" fill="#ffffff" />
+<path d="M257 2h1v6h-1zM259 2h1v6h-1zM261 2h1v6h-1zM263 2h1v6h-1zM265 2h1v6h-1zM267 2h1v6h-1z" class="tone-333" fill="#50575a" />
+</g></g>
+<!-- main normal slider position thumb; library normal slider position thumb; main bar slider position thumb -->
+<g clip-path="url(#controls-position-c2)"><g transform="translate(-278 12)"><path d="M279 0h27v1h-27zM276 1h1v8h-1zM278 1h1v8h-1zM306 1h1v8h-1zM279 9h27v1h-27z" class="tone-0" fill="#000000" />
+<path d="M276 0h1v1h-1zM278 0h1v1h-1zM306 0h1v1h-1zM276 9h1v1h-1zM278 9h1v1h-1zM306 9h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M279 1h1v1h-1zM305 1h1v1h-1zM279 8h1v1h-1zM305 8h1v1h-1z" class="tone-459" fill="#70777a" />
+<path d="M280 1h25v1h1v6h-1v1h-25v-1h-1v-6h1z" class="tone-584" fill="#90979a" />
+<path d="M277 0h1v10h-1z" fill="#ffffff" />
+<path d="M287 2h1v6h-1zM289 2h1v6h-1zM291 2h1v6h-1zM293 2h1v6h-1zM295 2h1v6h-1zM297 2h1v6h-1z" class="tone-333" fill="#50575a" />
+</g></g>
+</svg>

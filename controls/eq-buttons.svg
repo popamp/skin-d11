@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="26" viewBox="0 0 280 26">
+<defs>
+<clipPath id="controls-eq-buttons-c0"><rect x="0" y="0" width="44" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c1"><rect x="46" y="0" width="44" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c2"><rect x="92" y="0" width="32" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c3"><rect x="126" y="0" width="32" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c4"><rect x="160" y="0" width="32" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c5"><rect x="194" y="0" width="32" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c6"><rect x="228" y="0" width="26" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c7"><rect x="0" y="14" width="26" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c8"><rect x="28" y="14" width="26" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c9"><rect x="56" y="14" width="26" height="12" /></clipPath>
+</defs>
+<!-- equalizer normal button eq-presets normal -->
+<g clip-path="url(#controls-eq-buttons-c0)"><g transform="translate(-224 -164)"><path d="M0 0h275v315h-162v-1h-113v-1h113v-19h-113v-107h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-1h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-30h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1v-1h-1v1h-7v-1h-1z" class="tone-0" fill="#000000" />
+<rect x="1" y="150" width="273" height="13" class="tone-333" fill="#50575a" />
+<path d="M224 175h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M225 164h1v1h-1zM267 164h1v1h-1zM225 174h1v1h-1zM267 174h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M226 164h41v1h1v9h-1v1h-41v-1h-1v-9h1z" class="tone-459" fill="#70777a" />
+<path d="M225 176h1v1h-1zM267 176h1v1h-1z" fill="#a43809" />
+<path d="M226 176h41v1h1v9h-1v1h-41v-1h-1v-9h1z" fill="#e05010" />
+<path d="M234 167h1v2h-1zM238 167h1v2h-1z" class="tone-459" fill="#70777a" />
+<path d="M235 166h1v1h-1zM239 166h1v1h-1zM241 166h1v1h-1zM245 166h1v1h-1zM249 166h1v1h-1zM257 166h1v1h-1zM235 169h1v1h-1zM239 169h1v1h-1zM245 169h1v1h-1zM247 169h1v1h-1zM257 169h1v1h-1zM259 169h1v1h-1zM241 172h1v1h-1zM247 172h1v1h-1zM249 172h1v1h-1zM259 172h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M233 166h2v1h-1v2h1v1h-1v3h-1zM237 166h2v1h-1v2h1v1h-1v3h-1zM242 166h2v1h-2zM246 166h2v1h-2zM250 166h2v1h-2zM253 166h3v1h-1v6h-1v-6h-1zM258 166h2v1h-2zM235 167h1v2h-1zM239 167h1v2h-1zM241 167h1v2h1v1h-1v2h-1zM245 167h1v2h-1zM249 167h1v2h1v1h-1v2h-1zM257 167h1v2h-1zM246 169h1v1h-1zM258 169h1v1h-1zM239 170h1v3h-1zM247 170h1v2h-1zM259 170h1v2h-1zM242 172h2v1h-2zM245 172h2v1h-2zM250 172h2v1h-2zM257 172h2v1h-2z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- equalizer normal button eq-presets pressed -->
+<g clip-path="url(#controls-eq-buttons-c1)"><g transform="translate(-178 -176)"><path d="M0 0h275v315h-162v-1h-113v-1h113v-19h-113v-107h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-1h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-30h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1v-1h-1v1h-7v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M224 175h1v1h-1zM224 187h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M225 174h1v1h-1zM267 174h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M226 164h41v1h1v9h-1v1h-41v-1h-1v-9h1z" class="tone-459" fill="#70777a" />
+<path d="M225 176h1v1h-1zM267 176h1v1h-1zM225 186h1v1h-1zM267 186h1v1h-1z" fill="#a43809" />
+<path d="M226 176h41v1h1v9h-1v1h-41v-1h-1v-9h1z" fill="#e05010" />
+<path d="M233 178h2v1h-1v2h1v1h-1v3h-1zM237 178h2v1h-1v2h1v1h-1v3h-1zM242 178h2v1h-2zM246 178h2v1h-2zM250 178h2v1h-2zM253 178h3v1h-1v6h-1v-6h-1zM258 178h2v1h-2zM235 179h1v2h-1zM239 179h1v2h-1zM241 179h1v2h1v1h-1v2h-1zM245 179h1v2h-1zM249 179h1v2h1v1h-1v2h-1zM257 179h1v2h-1zM246 181h1v1h-1zM258 181h1v1h-1zM239 182h1v3h-1zM247 182h1v2h-1zM259 182h1v2h-1zM242 184h2v1h-2zM245 184h2v1h-2zM250 184h2v1h-2zM257 184h2v1h-2z" class="tone-0" fill="#000000" />
+<path d="M235 178h1v1h-1zM239 178h1v1h-1zM241 178h1v1h-1zM245 178h1v1h-1zM249 178h1v1h-1zM257 178h1v1h-1zM235 181h1v1h-1zM239 181h1v1h-1zM245 181h1v1h-1zM247 181h1v1h-1zM257 181h1v1h-1zM259 181h1v1h-1zM241 184h1v1h-1zM247 184h1v1h-1zM249 184h1v1h-1zM259 184h1v1h-1z" fill="#a43809" />
+<path d="M234 179h1v2h-1zM238 179h1v2h-1z" fill="#e05010" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload normal -->
+<g clip-path="url(#controls-eq-buttons-c2)"><g transform="translate(56 -119)"><path d="M0 0h275v315h-162v-1h-113v-1h113v-19h-113v-107h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-1h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-30h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1v-1h-1v1h-7v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M66 130h1v1h-1zM69 130h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M65 119h1v1h-1zM67 119h1v12h-1zM65 129h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M35 119h30v1h1v9h-1v1h-30z" class="tone-459" fill="#70777a" />
+<path d="M44 122h1v2h-1zM56 122h1v5h-1z" class="tone-459" fill="#70777a" />
+<path d="M43 121h1v1h-1zM45 121h1v1h-1zM55 121h1v1h-1zM57 121h1v1h-1zM47 127h1v1h-1zM49 127h1v1h-1zM55 127h1v1h-1zM57 127h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M44 121h1v1h-1zM47 121h1v6h-1zM49 121h1v6h-1zM51 121h3v1h-1v6h-1v-6h-1zM56 121h1v1h-1zM43 122h1v2h1v-2h1v6h-1v-3h-1v3h-1zM55 122h1v5h-1zM57 122h1v5h-1zM48 127h1v1h-1zM56 127h1v1h-1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload on -->
+<g clip-path="url(#controls-eq-buttons-c3)"><g transform="translate(31 -119)"><path d="M0 0h275v315h-162v-1h-113v-1h113v-19h-113v-107h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-1h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-30h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1v-1h-1v1h-7v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M125 130h1v1h-1zM128 130h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M126 119h1v12h-1z" class="tone-333" fill="#50575a" />
+<path d="M124 119h1v1h-1zM124 129h1v1h-1z" fill="#a43809" />
+<path d="M94 119h30v1h1v9h-1v1h-30z" fill="#e05010" />
+<path d="M103 121h1v1h-1zM106 121h1v6h-1zM108 121h1v6h-1zM110 121h3v1h-1v6h-1v-6h-1zM115 121h1v1h-1zM102 122h1v2h1v-2h1v6h-1v-3h-1v3h-1zM114 122h1v5h-1zM116 122h1v5h-1zM107 127h1v1h-1zM115 127h1v1h-1z" class="tone-0" fill="#000000" />
+<path d="M102 121h1v1h-1zM104 121h1v1h-1zM114 121h1v1h-1zM116 121h1v1h-1zM106 127h1v1h-1zM108 127h1v1h-1zM114 127h1v1h-1zM116 127h1v1h-1z" fill="#a43809" />
+<path d="M103 122h1v2h-1zM115 122h1v5h-1z" fill="#e05010" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload pressed -->
+<g clip-path="url(#controls-eq-buttons-c4)"><g transform="translate(6 -119)"><path d="M0 0h275v315h-162v-1h-113v-1h113v-19h-113v-107h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-1h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-30h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1v-1h-1v1h-7v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M184 130h1v1h-1zM187 130h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M185 119h1v12h-1z" class="tone-333" fill="#50575a" />
+<path d="M183 119h1v1h-1zM183 129h1v1h-1z" fill="#772605" />
+<path d="M153 119h30v1h1v9h-1v1h-30z" fill="#a43809" />
+<path d="M162 121h1v1h-1zM165 121h1v6h-1zM167 121h1v6h-1zM169 121h3v1h-1v6h-1v-6h-1zM174 121h1v1h-1zM161 122h1v2h1v-2h1v6h-1v-3h-1v3h-1zM173 122h1v5h-1zM175 122h1v5h-1zM166 127h1v1h-1zM174 127h1v1h-1z" class="tone-0" fill="#000000" />
+<path d="M161 121h1v1h-1zM163 121h1v1h-1zM173 121h1v1h-1zM175 121h1v1h-1zM165 127h1v1h-1zM167 127h1v1h-1zM173 127h1v1h-1zM175 127h1v1h-1z" fill="#772605" />
+<path d="M162 122h1v2h-1zM174 122h1v5h-1z" fill="#a43809" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload on_pressed -->
+<g clip-path="url(#controls-eq-buttons-c5)"><g transform="translate(-19 -119)"><path d="M0 0h275v315h-162v-1h-113v-1h113v-19h-113v-107h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-1h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-30h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1v-1h-1v1h-7v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M243 130h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M244 119h1v12h-1z" class="tone-333" fill="#50575a" />
+<path d="M242 119h1v1h-1zM242 129h1v1h-1z" fill="#772605" />
+<path d="M212 119h30v1h1v9h-1v1h-30z" fill="#a43809" />
+<path d="M221 121h1v1h-1zM224 121h1v6h-1zM226 121h1v6h-1zM228 121h3v1h-1v6h-1v-6h-1zM233 121h1v1h-1zM220 122h1v2h1v-2h1v6h-1v-3h-1v3h-1zM232 122h1v5h-1zM234 122h1v5h-1zM225 127h1v1h-1zM233 127h1v1h-1z" class="tone-0" fill="#000000" />
+<path d="M220 121h1v1h-1zM222 121h1v1h-1zM232 121h1v1h-1zM234 121h1v1h-1zM224 127h1v1h-1zM226 127h1v1h-1zM232 127h1v1h-1zM234 127h1v1h-1z" fill="#772605" />
+<path d="M221 122h1v2h-1zM233 122h1v5h-1z" fill="#a43809" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq normal -->
+<g clip-path="url(#controls-eq-buttons-c6)"><g transform="translate(218 -119)"><path d="M0 0h275v315h-162v-1h-113v-1h113v-19h-113v-107h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-1h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-30h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1v-1h-1v1h-7v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M8 124h1v2h-1z" class="tone-235" fill="#383e40" />
+<path d="M10 130h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M11 119h1v1h-1zM11 129h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M12 119h22v11h-22v-1h-1v-9h1zM35 119h30v1h1v9h-1v1h-30z" class="tone-459" fill="#70777a" />
+<path d="M20 122h1v5h-1z" class="tone-459" fill="#70777a" />
+<path d="M19 121h1v1h-1zM21 121h1v1h-1zM23 121h1v1h-1zM25 121h1v1h-1zM19 127h1v1h-1zM21 127h1v1h-1z" class="tone-724" fill="#b4babd" />
+<path d="M20 121h1v1h-1zM24 121h1v1h-1zM19 122h1v5h-1zM21 122h1v5h-1zM23 122h1v6h-1zM25 122h1v6h-1zM20 127h1v1h-1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq on -->
+<g clip-path="url(#controls-eq-buttons-c7)"><g transform="translate(-69 -105)"><path d="M0 0h275v315h-162v-1h-113v-1h113v-19h-113v-107h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-1h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-30h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1v-1h-1v1h-7v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M69 130h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M67 119h1v12h-1z" class="tone-333" fill="#50575a" />
+<path d="M70 119h1v1h-1zM70 129h1v1h-1z" fill="#a43809" />
+<path d="M71 119h22v11h-22v-1h-1v-9h1zM94 119h30v1h1v9h-1v1h-30z" fill="#e05010" />
+<path d="M79 121h1v1h-1zM83 121h1v1h-1zM78 122h1v5h-1zM80 122h1v5h-1zM82 122h1v6h-1zM84 122h1v6h-1zM79 127h1v1h-1z" class="tone-0" fill="#000000" />
+<path d="M78 121h1v1h-1zM80 121h1v1h-1zM82 121h1v1h-1zM84 121h1v1h-1zM78 127h1v1h-1zM80 127h1v1h-1z" fill="#a43809" />
+<path d="M79 122h1v5h-1z" fill="#e05010" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq pressed -->
+<g clip-path="url(#controls-eq-buttons-c8)"><g transform="translate(-100 -105)"><path d="M0 0h275v315h-162v-1h-113v-1h113v-19h-113v-107h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-1h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-30h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1v-1h-1v1h-7v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M128 130h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M126 119h1v12h-1z" class="tone-333" fill="#50575a" />
+<path d="M129 119h1v1h-1zM129 129h1v1h-1z" fill="#772605" />
+<path d="M130 119h22v11h-22v-1h-1v-9h1zM153 119h30v1h1v9h-1v1h-30z" fill="#a43809" />
+<path d="M138 121h1v1h-1zM142 121h1v1h-1zM137 122h1v5h-1zM139 122h1v5h-1zM141 122h1v6h-1zM143 122h1v6h-1zM138 127h1v1h-1z" class="tone-0" fill="#000000" />
+<path d="M137 121h1v1h-1zM139 121h1v1h-1zM141 121h1v1h-1zM143 121h1v1h-1zM137 127h1v1h-1zM139 127h1v1h-1z" fill="#772605" />
+<path d="M138 122h1v5h-1z" fill="#a43809" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq on_pressed -->
+<g clip-path="url(#controls-eq-buttons-c9)"><g transform="translate(-131 -105)"><path d="M0 0h275v315h-162v-1h-113v-1h113v-19h-113v-107h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-1h1v-1h8v1h2v-11h-2v1h-8v-1h-1v-30h1v-1h7v1h1v-1h-1v-7h1v-2h-1v-7h1v-1h-1v1h-7v-1h-1z" class="tone-0" fill="#000000" />
+<path d="M187 130h1v1h-1z" class="tone-235" fill="#383e40" />
+<path d="M185 119h1v12h-1z" class="tone-333" fill="#50575a" />
+<path d="M188 119h1v1h-1zM188 129h1v1h-1z" fill="#772605" />
+<path d="M189 119h22v11h-22v-1h-1v-9h1zM212 119h30v1h1v9h-1v1h-30z" fill="#a43809" />
+<path d="M197 121h1v1h-1zM201 121h1v1h-1zM196 122h1v5h-1zM198 122h1v5h-1zM200 122h1v6h-1zM202 122h1v6h-1zM197 127h1v1h-1z" class="tone-0" fill="#000000" />
+<path d="M196 121h1v1h-1zM198 121h1v1h-1zM200 121h1v1h-1zM202 121h1v1h-1zM196 127h1v1h-1zM198 127h1v1h-1z" fill="#772605" />
+<path d="M197 122h1v5h-1z" fill="#a43809" />
+</g></g>
+</svg>

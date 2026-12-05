@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="32" viewBox="0 0 280 32">
+<defs>
+<clipPath id="controls-toggles-c0"><rect x="0" y="0" width="47" height="15" /></clipPath>
+<clipPath id="controls-toggles-c1"><rect x="49" y="0" width="47" height="15" /></clipPath>
+<clipPath id="controls-toggles-c2"><rect x="98" y="0" width="47" height="15" /></clipPath>
+<clipPath id="controls-toggles-c3"><rect x="147" y="0" width="47" height="15" /></clipPath>
+<clipPath id="controls-toggles-c4"><rect x="196" y="0" width="28" height="15" /></clipPath>
+<clipPath id="controls-toggles-c5"><rect x="226" y="0" width="28" height="15" /></clipPath>
+<clipPath id="controls-toggles-c6"><rect x="0" y="17" width="28" height="15" /></clipPath>
+<clipPath id="controls-toggles-c7"><rect x="30" y="17" width="28" height="15" /></clipPath>
+<clipPath id="controls-toggles-c8"><rect x="60" y="17" width="23" height="12" /></clipPath>
+<clipPath id="controls-toggles-c9"><rect x="85" y="17" width="23" height="12" /></clipPath>
+<clipPath id="controls-toggles-c10"><rect x="110" y="17" width="23" height="12" /></clipPath>
+<clipPath id="controls-toggles-c11"><rect x="135" y="17" width="23" height="12" /></clipPath>
+<clipPath id="controls-toggles-c12"><rect x="160" y="17" width="23" height="12" /></clipPath>
+<clipPath id="controls-toggles-c13"><rect x="185" y="17" width="23" height="12" /></clipPath>
+<clipPath id="controls-toggles-c14"><rect x="210" y="17" width="23" height="12" /></clipPath>
+<clipPath id="controls-toggles-c15"><rect x="235" y="17" width="23" height="12" /></clipPath>
+</defs>
+<!-- main normal toggle shuffle toggle-shuffle normal; main bar toggle shuffle toggle-shuffle normal -->
+<g clip-path="url(#controls-toggles-c0)"><g transform="translate(-28 0)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M27 1h2v1h-2zM27 14h2v1h-2z" class="tone-333" fill="#50575a" />
+<path d="M1 1h26v1h2v-1h46v14h-46v-1h-2v1h-26z" class="tone-459" fill="#70777a" />
+<path d="M27 16h2v1h-2z" fill="#772605" />
+<path d="M1 16h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#a43809" />
+<g><path d="M46.5 5H48.5L53.5 11H55.5M46.5 11H48.5L53.5 5H55.5" fill="none" stroke-width="2" class="tone-898-stroke" stroke="#e0e7ea" /><polygon points="55,2 55,8 58,5" class="tone-898" fill="#e0e7ea" /><polygon points="55,8 55,14 58,11" class="tone-898" fill="#e0e7ea" /></g>
+</g></g>
+<!-- main normal toggle shuffle toggle-shuffle pressed; main bar toggle shuffle toggle-shuffle pressed -->
+<g clip-path="url(#controls-toggles-c1)"><g transform="translate(21 -15)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M27 14h2v1h-2z" class="tone-333" fill="#50575a" />
+<path d="M1 1h26v1h2v-1h46v14h-46v-1h-2v1h-26z" class="tone-459" fill="#70777a" />
+<path d="M27 16h2v1h-2zM27 29h2v1h-2z" fill="#772605" />
+<path d="M1 16h26v1h2v-1h46v14h-46v-1h-2v1h-26zM27 31h2v1h-2z" fill="#a43809" />
+<path d="M1 31h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#e05010" />
+<g><path d="M46.5 5H48.5L53.5 11H55.5M46.5 11H48.5L53.5 5H55.5" fill="none" stroke-width="2" class="tone-898-stroke" stroke="#e0e7ea" /><polygon points="55,2 55,8 58,5" class="tone-898" fill="#e0e7ea" /><polygon points="55,8 55,14 58,11" class="tone-898" fill="#e0e7ea" /></g>
+<g transform="translate(0 15)"><path d="M46.5 5H48.5L53.5 11H55.5M46.5 11H48.5L53.5 5H55.5" fill="none" stroke-width="2" class="tone-0-stroke" stroke="#000000" /><polygon points="55,2 55,8 58,5" class="tone-0" fill="#000000" /><polygon points="55,8 55,14 58,11" class="tone-0" fill="#000000" /></g>
+</g></g>
+<!-- main normal toggle shuffle toggle-shuffle on; main bar toggle shuffle toggle-shuffle on -->
+<g clip-path="url(#controls-toggles-c2)"><g transform="translate(70 -30)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M27 29h2v1h-2zM27 46h2v1h-2z" fill="#772605" />
+<path d="M1 16h26v1h2v-1h46v14h-46v-1h-2v1h-26zM27 31h2v1h-2zM27 44h2v1h-2zM1 46h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#a43809" />
+<path d="M1 31h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#e05010" />
+<g transform="translate(0 15)"><path d="M46.5 5H48.5L53.5 11H55.5M46.5 11H48.5L53.5 5H55.5" fill="none" stroke-width="2" class="tone-0-stroke" stroke="#000000" /><polygon points="55,2 55,8 58,5" class="tone-0" fill="#000000" /><polygon points="55,8 55,14 58,11" class="tone-0" fill="#000000" /></g>
+<g transform="translate(0 30)"><path d="M46.5 5H48.5L53.5 11H55.5M46.5 11H48.5L53.5 5H55.5" fill="none" stroke-width="2" class="tone-0-stroke" stroke="#000000" /><polygon points="55,2 55,8 58,5" class="tone-0" fill="#000000" /><polygon points="55,8 55,14 58,11" class="tone-0" fill="#000000" /></g>
+</g></g>
+<!-- main normal toggle shuffle toggle-shuffle on_pressed; main bar toggle shuffle toggle-shuffle on_pressed -->
+<g clip-path="url(#controls-toggles-c3)"><g transform="translate(119 -45)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M44 61h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M23 61h21v1h1v10h-1v1h-21z" class="tone-459" fill="#70777a" />
+<path d="M46 61h1v1h-1z" fill="#772605" />
+<path d="M47 61h21v24h-21v-1h-1v-10h1v-2h-1v-10h1zM69 61h21v1h1v10h-1v2h1v10h-1v1h-21z" fill="#a43809" />
+<path d="M27 46h2v1h-2zM27 59h2v1h-2z" fill="#772605" />
+<path d="M27 44h2v1h-2zM1 46h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#a43809" />
+<path d="M1 31h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#e05010" />
+<g transform="translate(0 30)"><path d="M46.5 5H48.5L53.5 11H55.5M46.5 11H48.5L53.5 5H55.5" fill="none" stroke-width="2" class="tone-0-stroke" stroke="#000000" /><polygon points="55,2 55,8 58,5" class="tone-0" fill="#000000" /><polygon points="55,8 55,14 58,11" class="tone-0" fill="#000000" /></g>
+<g transform="translate(0 45)"><path d="M46.5 5H48.5L53.5 11H55.5M46.5 11H48.5L53.5 5H55.5" fill="none" stroke-width="2" class="tone-0-stroke" stroke="#000000" /><polygon points="55,2 55,8 58,5" class="tone-0" fill="#000000" /><polygon points="55,8 55,14 58,11" class="tone-0" fill="#000000" /></g>
+</g></g>
+<!-- main normal toggle repeat toggle-repeat normal; main bar toggle repeat toggle-repeat normal -->
+<g clip-path="url(#controls-toggles-c4)"><g transform="translate(196 0)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M27 1h2v1h-2zM27 14h2v1h-2z" class="tone-333" fill="#50575a" />
+<path d="M1 1h26v1h2v-1h46v14h-46v-1h-2v1h-26z" class="tone-459" fill="#70777a" />
+<path d="M27 16h2v1h-2z" fill="#772605" />
+<path d="M1 16h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#a43809" />
+<g><path d="M9.8 8A4.2 4.2 0 0 1 16.1 4.4M18.2 8A4.2 4.2 0 0 1 11.9 11.6" fill="none" stroke-width="1.5" class="tone-898-stroke" stroke="#e0e7ea" /><polygon points="19,3.5 19,8 14.5,8" class="tone-898" fill="#e0e7ea" /><polygon points="9,12.5 9,8 13.5,8" class="tone-898" fill="#e0e7ea" /></g>
+</g></g>
+<!-- main normal toggle repeat toggle-repeat pressed; main bar toggle repeat toggle-repeat pressed -->
+<g clip-path="url(#controls-toggles-c5)"><g transform="translate(226 -15)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M27 14h2v1h-2z" class="tone-333" fill="#50575a" />
+<path d="M1 1h26v1h2v-1h46v14h-46v-1h-2v1h-26z" class="tone-459" fill="#70777a" />
+<path d="M27 16h2v1h-2zM27 29h2v1h-2z" fill="#772605" />
+<path d="M1 16h26v1h2v-1h46v14h-46v-1h-2v1h-26zM27 31h2v1h-2z" fill="#a43809" />
+<path d="M1 31h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#e05010" />
+<g transform="translate(0 15)"><path d="M9.8 8A4.2 4.2 0 0 1 16.1 4.4M18.2 8A4.2 4.2 0 0 1 11.9 11.6" fill="none" stroke-width="1.5" class="tone-0-stroke" stroke="#000000" /><polygon points="19,3.5 19,8 14.5,8" class="tone-0" fill="#000000" /><polygon points="9,12.5 9,8 13.5,8" class="tone-0" fill="#000000" /></g>
+</g></g>
+<!-- main normal toggle repeat toggle-repeat on; main bar toggle repeat toggle-repeat on -->
+<g clip-path="url(#controls-toggles-c6)"><g transform="translate(0 -13)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M27 29h2v1h-2zM27 46h2v1h-2z" fill="#772605" />
+<path d="M1 16h26v1h2v-1h46v14h-46v-1h-2v1h-26zM27 31h2v1h-2zM27 44h2v1h-2zM1 46h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#a43809" />
+<path d="M1 31h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#e05010" />
+<g transform="translate(0 30)"><path d="M9.8 8A4.2 4.2 0 0 1 16.1 4.4M18.2 8A4.2 4.2 0 0 1 11.9 11.6" fill="none" stroke-width="1.5" class="tone-0-stroke" stroke="#000000" /><polygon points="19,3.5 19,8 14.5,8" class="tone-0" fill="#000000" /><polygon points="9,12.5 9,8 13.5,8" class="tone-0" fill="#000000" /></g>
+</g></g>
+<!-- main normal toggle repeat toggle-repeat on_pressed; main bar toggle repeat toggle-repeat on_pressed -->
+<g clip-path="url(#controls-toggles-c7)"><g transform="translate(30 -28)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M0 61h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M1 61h21v12h-21v-1h-1v-10h1zM23 61h21v1h1v10h-1v1h-21z" class="tone-459" fill="#70777a" />
+<path d="M27 46h2v1h-2zM27 59h2v1h-2z" fill="#772605" />
+<path d="M27 44h2v1h-2zM1 46h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#a43809" />
+<path d="M1 31h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#e05010" />
+<g transform="translate(0 45)"><path d="M9.8 8A4.2 4.2 0 0 1 16.1 4.4M18.2 8A4.2 4.2 0 0 1 11.9 11.6" fill="none" stroke-width="1.5" class="tone-0-stroke" stroke="#000000" /><polygon points="19,3.5 19,8 14.5,8" class="tone-0" fill="#000000" /><polygon points="9,12.5 9,8 13.5,8" class="tone-0" fill="#000000" /></g>
+</g></g>
+<!-- main normal toggle eq-window toggle-eq-window normal; main bar toggle eq-window toggle-eq-window normal -->
+<g clip-path="url(#controls-toggles-c8)"><g transform="translate(60 -44)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M0 61h1v1h-1zM0 72h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M1 61h21v12h-21v-1h-1v-10h1zM23 61h21v1h1v10h-1v1h-21z" class="tone-459" fill="#70777a" />
+<path d="M0 73h1v1h-1z" fill="#a43809" />
+<path d="M1 73h21v12h-21v-1h-1v-10h1zM23 73h21v1h1v10h-1v1h-21z" fill="#e05010" />
+<path d="M1 46h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#a43809" />
+<path d="M5 63h2v5h1v1h-1v2h-2v-2h-1v-1h1zM10 63h2v2h1v1h-1v5h-2v-5h-1v-1h1zM15 63h2v4h1v1h-1v3h-2v-3h-1v-1h1z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- main normal toggle playlist-window toggle-playlist-window normal; main bar toggle playlist-window toggle-playlist-window normal -->
+<g clip-path="url(#controls-toggles-c9)"><g transform="translate(62 -44)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M44 61h1v1h-1zM44 72h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M1 61h21v12h-21v-1h-1v-10h1zM23 61h21v1h1v10h-1v1h-21z" class="tone-459" fill="#70777a" />
+<path d="M46 61h1v1h-1zM46 72h1v2h-1z" fill="#772605" />
+<path d="M47 61h21v24h-21v-1h-1v-10h1v-2h-1v-10h1zM44 73h1v1h-1z" fill="#a43809" />
+<path d="M1 73h21v12h-21v-1h-1v-10h1zM23 73h21v1h1v10h-1v1h-21z" fill="#e05010" />
+<path d="M27 59h2v1h-2z" fill="#772605" />
+<path d="M1 46h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#a43809" />
+<path d="M28 63h2v2h-2zM31 63h9v2h-9zM28 66h2v2h-2zM31 66h9v2h-9zM28 69h2v2h-2zM31 69h9v2h-9z" class="tone-898" fill="#e0e7ea" />
+</g></g>
+<!-- main normal toggle eq-window toggle-eq-window pressed; main bar toggle eq-window toggle-eq-window pressed -->
+<g clip-path="url(#controls-toggles-c10)"><g transform="translate(64 -44)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M44 61h1v1h-1zM44 72h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M23 61h21v1h1v10h-1v1h-21z" class="tone-459" fill="#70777a" />
+<path d="M46 61h1v1h-1zM46 72h1v2h-1z" fill="#772605" />
+<path d="M47 61h21v24h-21v-1h-1v-10h1v-2h-1v-10h1zM69 61h21v1h1v10h-1v2h1v10h-1v1h-21zM44 73h1v1h-1z" fill="#a43809" />
+<path d="M23 73h21v1h1v10h-1v1h-21z" fill="#e05010" />
+<path d="M51 63h2v5h1v1h-1v2h-2v-2h-1v-1h1zM56 63h2v2h1v1h-1v5h-2v-5h-1v-1h1zM61 63h2v4h1v1h-1v3h-2v-3h-1v-1h1z" class="tone-0" fill="#000000" />
+<path d="M1 46h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#a43809" />
+</g></g>
+<!-- main normal toggle playlist-window toggle-playlist-window pressed; main bar toggle playlist-window toggle-playlist-window pressed -->
+<g clip-path="url(#controls-toggles-c11)"><g transform="translate(66 -44)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M90 61h1v1h-1zM90 72h1v2h-1z" fill="#772605" />
+<path d="M47 61h21v24h-21v-1h-1v-10h1v-2h-1v-10h1zM69 61h21v1h1v10h-1v2h1v10h-1v1h-21z" fill="#a43809" />
+<path d="M74 63h2v2h-2zM77 63h9v2h-9zM74 66h2v2h-2zM77 66h9v2h-9zM74 69h2v2h-2zM77 69h9v2h-9z" class="tone-0" fill="#000000" />
+<path d="M1 46h26v1h2v-1h46v14h-46v-1h-2v1h-26z" fill="#a43809" />
+</g></g>
+<!-- main normal toggle eq-window toggle-eq-window on; main bar toggle eq-window toggle-eq-window on -->
+<g clip-path="url(#controls-toggles-c12)"><g transform="translate(160 -56)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M0 72h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M1 61h21v12h-21v-1h-1v-10h1zM23 61h21v1h1v10h-1v1h-21z" class="tone-459" fill="#70777a" />
+<path d="M0 73h1v1h-1zM0 84h1v1h-1z" fill="#a43809" />
+<path d="M1 73h21v12h-21v-1h-1v-10h1zM23 73h21v1h1v10h-1v1h-21z" fill="#e05010" />
+<path d="M5 75h2v5h1v1h-1v2h-2v-2h-1v-1h1zM10 75h2v2h1v1h-1v5h-2v-5h-1v-1h1zM15 75h2v4h1v1h-1v3h-2v-3h-1v-1h1z" class="tone-0" fill="#000000" />
+</g></g>
+<!-- main normal toggle playlist-window toggle-playlist-window on; main bar toggle playlist-window toggle-playlist-window on -->
+<g clip-path="url(#controls-toggles-c13)"><g transform="translate(162 -56)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M44 72h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M1 61h21v12h-21v-1h-1v-10h1zM23 61h21v1h1v10h-1v1h-21z" class="tone-459" fill="#70777a" />
+<path d="M46 72h1v2h-1zM46 84h1v1h-1z" fill="#772605" />
+<path d="M47 61h21v24h-21v-1h-1v-10h1v-2h-1v-10h1zM44 73h1v1h-1zM44 84h1v1h-1z" fill="#a43809" />
+<path d="M1 73h21v12h-21v-1h-1v-10h1zM23 73h21v1h1v10h-1v1h-21z" fill="#e05010" />
+<path d="M28 75h2v2h-2zM31 75h9v2h-9zM28 78h2v2h-2zM31 78h9v2h-9zM28 81h2v2h-2zM31 81h9v2h-9z" class="tone-0" fill="#000000" />
+</g></g>
+<!-- main normal toggle eq-window toggle-eq-window on_pressed; main bar toggle eq-window toggle-eq-window on_pressed -->
+<g clip-path="url(#controls-toggles-c14)"><g transform="translate(164 -56)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M44 72h1v1h-1z" class="tone-333" fill="#50575a" />
+<path d="M23 61h21v1h1v10h-1v1h-21z" class="tone-459" fill="#70777a" />
+<path d="M46 72h1v2h-1zM46 84h1v1h-1z" fill="#772605" />
+<path d="M47 61h21v24h-21v-1h-1v-10h1v-2h-1v-10h1zM69 61h21v1h1v10h-1v2h1v10h-1v1h-21zM44 73h1v1h-1zM44 84h1v1h-1z" fill="#a43809" />
+<path d="M23 73h21v1h1v10h-1v1h-21z" fill="#e05010" />
+<path d="M51 75h2v5h1v1h-1v2h-2v-2h-1v-1h1zM56 75h2v2h1v1h-1v5h-2v-5h-1v-1h1zM61 75h2v4h1v1h-1v3h-2v-3h-1v-1h1z" class="tone-0" fill="#000000" />
+</g></g>
+<!-- main normal toggle playlist-window toggle-playlist-window on_pressed; main bar toggle playlist-window toggle-playlist-window on_pressed -->
+<g clip-path="url(#controls-toggles-c15)"><g transform="translate(166 -56)"><path d="M0 0h92v85h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22v24h-1v-24h-22z" class="tone-0" fill="#000000" />
+<path d="M90 72h1v2h-1zM90 84h1v1h-1z" fill="#772605" />
+<path d="M47 61h21v24h-21v-1h-1v-10h1v-2h-1v-10h1zM69 61h21v1h1v10h-1v2h1v10h-1v1h-21z" fill="#a43809" />
+<path d="M74 75h2v2h-2zM77 75h9v2h-9zM74 78h2v2h-2zM77 78h9v2h-9zM74 81h2v2h-2zM77 81h9v2h-9z" class="tone-0" fill="#000000" />
+</g></g>
+</svg>

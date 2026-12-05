@@ -1,9 +1,15 @@
-"""Builds the D11 skin: SVG sheets and skin.toml, from the bitmaps of d11amp's default theme.
+"""Builds the D11 skin: its pictures and skin.toml, from the bitmaps of d11amp's default theme.
 
     python3 -I -B tools/gen_d11_skin.py OUT_DIR [--psz FILE]
 
 The main window also has a bar view, a strip across the screen put
-together from the same sheets, which the user switches to in the main menu.
+together from the same pictures, which the user switches to in the main
+menu; there is a media library and a frame for plug-in windows.
+
+The bitmaps become sheets in the classic layout, which are not written into
+the skin: tools/classic14.py lays the windows out from areas of them and
+tools/cut.py cuts those areas into the skin's own files (main.svg,
+equalizer.svg, playlist.svg, title/, and each control once under controls/).
 
 The theme is flat pixel art, so every area of one colour becomes one whole
 shape: a rectangle where it is one, an outline otherwise. An area is drawn
@@ -14,11 +20,19 @@ import argparse
 import colorsys
 import io
 import os
+import shutil
+import sys
+import tempfile
 import zipfile
 
 import numpy as np
 from PIL import Image
 from scipy import ndimage
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from classic14 import TITLE_H, Classic, Look  # noqa: E402
+from cut import Cutter, classic_home  # noqa: E402
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 REFERENCE = os.path.join(TOOLS, "d11amp-default.wsz")
@@ -70,8 +84,13 @@ META = """\
 name = "Popamp D11"
 author = "Christian Ruesch (vector port by Popamp)"
 format_version = 1
-min_popamp = "1.0.0"
+min_popamp = "1.4.0"
 """
+
+# The lettering of the small texts and the play time, which stays a sheet in the skin
+LETTERING = ("text", "numbers")
+# The letters of plug-in windows' names: the system's sans-serif font, as light as the theme's title letters
+TITLE = {"size": 7, "color": "#e0e7ea"}
 
 
 BODY, DISPLAY, LINE, COLON = "#50575a", "#20272a", "#000000", "#e0e7ea"
@@ -83,17 +102,17 @@ BAR_LEFT, BAR_RIGHT, BAR_MIN = 316, 222, 640
 # for the bar at this size (see bar_buttons)
 BAR_BUTTON = 10
 
-BAR_WINDOW = """\
-
-# --- the main window's bar view, from the sheets above ---
-
-[[window]]
-key = "main"
+BAR_VIEW = """\
 
 [window.bar]
 edge = "bottom"
 size = [%d, %d]
 """ % (BAR_MIN, BAR_H)
+
+# The title bar's pieces on the titlebar sheet and the windows' name plates (see classic14.Look); the library's
+# name is a picture of its own, name-library
+LOOK = Look(sheet=lambda name: f"sheets/{name}.svg", left=1, right=1, plain=43, fill=45, menu_gap=3, min_gap=3,
+            plates={"main": (154, 21), "eq": (117, 41), "playlist": (58, 37)})
 
 
 # The media library: the playlist's frame from its sheet, as in the classic
@@ -519,7 +538,7 @@ def bar_window():
                      on=area(sheet, *on, w, h), on_pressed=area(sheet, *on_down, w, h), flag=flag, click=click, **more)  # fmt: skip
     e += element("button", (end(209), 5, end(209 + b), 5 + b), normal=bar_area(b, 0), pressed=bar_area(b, b),
                  click="exit", tip="Close")  # fmt: skip
-    return [BAR_WINDOW.rstrip("\n"), *e]
+    return [BAR_VIEW.rstrip("\n"), *e]
 
 
 def title_picture(pledit, text):
@@ -589,9 +608,24 @@ def library_pictures(pledit):
         "seek-right": rects(STRIP_RIGHT, SEEK_H, *band(STRIP_RIGHT, 0, r, right=True)),
         "transport": rects(tw, th, *frame(0, 0, 116, 20, BODY), *frame(118, 1, 24, 18, BODY)),
         "status": rects(*STATUS, *frame(0, 0, *STATUS)),
-        "title-right": svg(maximize(pledit[0:41, 153:178])),
-        "max-pressed": svg(maximize(pledit[42:51, 61:70], at=(0, 0), face="#e05010", ink=LINE)),
     }
+
+
+def library_name(pledit, title):
+    """The library's name for the shared title bar: `title` on a 14-row slice of the playlist's title plate,
+    where PLAYLIST's plate is, focused at row 0 and not at row 15."""
+    h, w = title.shape[:2]
+    img = np.zeros((2 * TITLE_H + 1, w, 3), dtype=np.uint8)
+    for y, src in ((0, 0), (TITLE_H + 1, 21)):
+        img[y : y + TITLE_H, :] = pledit[src : src + TITLE_H, 60:61]
+        img[y + TITLE_TOP : y + TITLE_TOP + h, :] = title
+    return img
+
+
+def maximize_buttons(titlebar):
+    """The library's Maximize, normal and pressed side by side: Minimize's buttons with Maximize's glyph."""
+    return np.concatenate([maximize(titlebar[0:9, 9:18], at=(0, 0)),
+                           maximize(titlebar[9:18, 9:18], at=(0, 0), face="#e05010", ink=LINE)], axis=1)  # fmt: skip
 
 
 def maximize(img, at=((4, 3), (4, 24)), face="#70777a", ink=COLON):
@@ -605,23 +639,23 @@ def maximize(img, at=((4, 3), (4, 24)), face="#70777a", ink=COLON):
     return img
 
 
-def library_window(title_width):
-    """The media library as TOML: the playlist's frame with its own title, the display with the visualizer under
-    the title, the position bar over the bottom and the transport in the bottom's middle."""
+def library_window(classic, title_width):
+    """The media library as TOML: the playlist's frame under the shared title bar, with a name of its own, the
+    display with the visualizer under the title, the position bar over the bottom and the transport in the
+    bottom's middle."""
     pl = lambda x, y, w, h: area("pledit", x, y, w, h)
-    ml_area = lambda name, x, y, w, h: {"file": f"ml/{name}.svg", "area": [x, y, w, h]}
-    # the title bar's parts, as the window has focus and as it has not
-    focus = lambda x: {"normal": pl(x, 0, 25, TITLE_ROWS), "inactive": pl(x, 21, 25, TITLE_ROWS)}
+    name = lambda y: area("name-library", 0, y, title_width, TITLE_H)
+    # the title's rows under the bar, as the window has focus and as it has not
+    rows = TITLE_ROWS - TITLE_H
+    focus = lambda x: {"normal": pl(x, TITLE_H, 25, rows), "inactive": pl(x, 21 + TITLE_H, 25, rows)}
     v, top, bottom = "normal", LIST_TOP, f"end-{BOTTOM_H + SEEK_H}"
-    e = ["", "# --- the media library, in the playlist's frame from the sheets above ---", "", "[[window]]", 'key = "library"',
+    e = ["", "# --- the media library, in the playlist's frame ---", "", "[[window]]", 'id = "library"',
          'placement = "docked"', 'empty_press = "nothing"', "wheel_scrolls_list = true", "", "[window.normal]",
-         "size = [400, 232]", "resize_step = [25, 29]", 'cursor = "pnormal"']  # fmt: skip
-    e += element("image", (0, 0, 25, TITLE_ROWS), v, **focus(0))
-    e += element("image", (25, 0, "end-25", TITLE_ROWS), v, **focus(127), fill="tile")
-    e += element("image", ("end-25", 0, "end", TITLE_ROWS), v, normal=ml_area("title-right", 0, 0, 25, TITLE_ROWS),
-                 inactive=ml_area("title-right", 0, 21, 25, TITLE_ROWS))  # fmt: skip
-    half = title_width // 2
-    e += element("image", (f"center-{half}", TITLE_TOP, f"center+{title_width - half}", TITLE_TOP + 9), v, normal="ml/title.svg")
+         "size = [400, 232]", "resize_step = [25, 29]", 'cursor = "pnormal"', 'title_bar = "title"',
+         f"title_letters = {toml({'normal': name(0), 'inactive': name(TITLE_H + 1)})}"]  # fmt: skip
+    e += element("image", (0, TITLE_H, 25, rows), v, **focus(0))
+    e += element("image", (25, TITLE_H, "end-25", TITLE_ROWS), v, **focus(127), fill="tile")
+    e += element("image", ("end-25", TITLE_H, "end", TITLE_ROWS), v, **focus(153))
     e += pieces("strip", STRIP_TOP, STRIP_H, v)
     e += element("image", (0, top, 12, bottom), v, normal=pl(0, 42, 12, 29), fill="tile")
     e += element("image", ("end-20", top, "end", bottom), v, normal=pl(31, 42, 20, 29), fill="tile")
@@ -631,18 +665,24 @@ def library_window(title_width):
     e += element("image", (0, b, 12, "end"), v, normal=pl(0, 74, 12, BOTTOM_H))
     e += element("image", (12, b, "end-20", "end"), v, normal=pl(179, 2, 25, BOTTOM_H), fill="tile")
     e += element("image", ("end-20", b, "end", "end"), v, normal=pl(256, 74, 20, BOTTOM_H))
-    e += element("drag", (0, 0, "end-22", STRIP_TOP + WELL_TOP), v, double="toggle-library-maximize", cursor="ptbar")
-    e += element("button", ("end-21", 3, "end-12", 12), v, pressed=ml_area("max-pressed", 0, 0, 9, 9), click="toggle-library-maximize",
-                 tip="Maximize")  # fmt: skip
-    e += element("button", ("end-11", 3, "end-2", 12), v, pressed=pl(52, 42, 9, 9), click="toggle-library-window",
-                 cursor="pclose", tip="Close")  # fmt: skip
+    e += element("drag", (0, 0, "end", STRIP_TOP + WELL_TOP), v, double="toggle-library-maximize", cursor="ptbar")
     e += library_display(v)
     # over the right side's groove: each list has a bar of its own
     thumb = {"normal": pl(52, 53, 8, 18), "pressed": pl(61, 53, 8, 18)}
     e += element("library", (12, top, "end-7", bottom), v, menu="library", thumb=thumb)
     e += library_bottom(v)
     e += element("resize", ("end-20", "end-20", "end", "end"), v, cursor="psize")
+    maximize = {"normal": area("maximize", 0, 0, 9, 9), "pressed": area("maximize", 9, 0, 9, 9)}
+    e += classic.bar_button(maximize, 12, gap=classic.gap(), click="toggle-library-maximize", tip="Maximize")
+    e += classic.close("toggle-library-window", "pclose")
     return e
+
+
+def windows(title_width):
+    """Every window, its bars and its shade bars."""
+    classic = Classic(LOOK)
+    return [*classic.title_bar(), *classic.shade_bars(), *classic.main_window(bar_window()), *classic.eq_window(),
+            *classic.playlist_window(), *library_window(classic, title_width), *classic.plugin_window()]
 
 
 def pieces(name, top, h, v):
@@ -728,36 +768,57 @@ def library_bottom(v):
     return e
 
 
+def home(sheet, area):
+    """The file a piece goes to: the library's name with the windows' names, its Maximize with the title buttons."""
+    if sheet == "name-library":
+        return "title/names.svg"
+    if sheet == "maximize":
+        return "title/buttons.svg"
+    return classic_home(sheet, area)
+
+
+# What an earlier build wrote, sheets among them; build writes it again
+OLD = ("sheets", "title", "controls", "bar", "ml", "main.svg", "equalizer.svg", "playlist.svg", *(f"{n}.svg" for n in LETTERING))
+
+
+def write(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as f:
+        f.write(text)
+
+
 def build(out):
     ref = read_reference(REFERENCE)
     images = {name: ref[name] for name in SHEETS}
     merge_near_colours(images)
     extra = vector_icons(images)
     extra["main"] = popamp_mark(images["main"])
-    os.makedirs(os.path.join(out, "sheets"), exist_ok=True)
-    for name, img in images.items():
-        with open(os.path.join(out, "sheets", f"{name}.svg"), "w") as f:
-            f.write(svg(img, extra.get(name, ())))
-    lines = [META, "[sheets]"]
-    lines += [f'{name} = "sheets/{name}.svg"' for name in SHEETS]
-    lines += ["", *playlist_colours(ref["pledit.txt"]), "", *vis_colours(ref["viscolor.txt"])]
-    os.makedirs(os.path.join(out, "bar"), exist_ok=True)
-    for name, picture in bar_pictures().items():
-        with open(os.path.join(out, "bar", f"{name}.svg"), "w") as f:
-            f.write(picture)
-    lines += bar_window()
+    for old in OLD:
+        path = os.path.join(out, old)
+        shutil.rmtree(path) if os.path.isdir(path) else os.path.exists(path) and os.remove(path)
     title = title_picture(images["pledit"], "MEDIA LIBRARY")
-    os.makedirs(os.path.join(out, "ml"), exist_ok=True)
-    with open(os.path.join(out, "ml", "title.svg"), "w") as f:
-        f.write(svg(title))
-    for name, picture in library_pictures(images["pledit"]).items():
-        with open(os.path.join(out, "ml", f"{name}.svg"), "w") as f:
-            f.write(picture)
-    lines += library_window(title.shape[1])
-    # after everything that draws, so every grey in use is in the sets
-    lines[1:1] = colour_sets()
-    with open(os.path.join(out, "skin.toml"), "w") as f:
-        f.write("\n".join(lines) + "\n")
+    with tempfile.TemporaryDirectory() as tmp:
+        sheets = {}
+        cut = {**{name: svg(img, extra.get(name, ())) for name, img in images.items() if name not in LETTERING},
+               "name-library": svg(library_name(images["pledit"], title)), "maximize": svg(maximize_buttons(images["titlebar"]))}  # fmt: skip
+        for name, text in cut.items():
+            write(os.path.join(tmp, f"{name}.svg"), text)
+            sheets[f"sheets/{name}.svg"] = (name, os.path.join(tmp, f"{name}.svg"))
+        for name in LETTERING:
+            write(os.path.join(out, f"{name}.svg"), svg(images[name], extra.get(name, ())))
+        lines = [META, "# The lettering of the small texts and the play time.", "[sheets]"]
+        lines += [f'{name} = "{name}.svg"' for name in LETTERING]
+        lines += ["", "# The letters of plug-in windows' names.", "[title]", *(f"{k} = {toml(v)}" for k, v in TITLE.items())]
+        lines += ["", *playlist_colours(ref["pledit.txt"]), "", *vis_colours(ref["viscolor.txt"])]
+        for name, picture in bar_pictures().items():
+            write(os.path.join(out, "bar", f"{name}.svg"), picture)
+        for name, picture in library_pictures(images["pledit"]).items():
+            write(os.path.join(out, "ml", f"{name}.svg"), picture)
+        lines += windows(title.shape[1])
+        # after everything that draws, so every grey in use is in the sets
+        lines[1:1] = colour_sets()
+        text = Cutter(sheets, home).cut("\n".join(lines) + "\n", out)
+    write(os.path.join(out, "skin.toml"), text)
 
 
 def pack(out, psz):
@@ -765,9 +826,12 @@ def pack(out, psz):
     with zipfile.ZipFile(psz, "w", zipfile.ZIP_DEFLATED) as z:
         for name in ("skin.toml", "README.md", "COPYRIGHT", "LICENSE-CC0", "LICENSE-APACHE", "LICENSE-MIT"):
             z.write(os.path.join(out, name), name)
-        for folder in ("sheets", "bar", "ml"):
-            for name in sorted(os.listdir(os.path.join(out, folder))):
-                z.write(os.path.join(out, folder, name), f"{folder}/{name}")
+        for d, dirs, files in sorted(os.walk(out)):
+            dirs[:] = sorted(x for x in dirs if not x.startswith(".") and not (d == out and x == "tools"))
+            for name in sorted(files):
+                if name.endswith(".svg"):
+                    path = os.path.join(d, name)
+                    z.write(path, os.path.relpath(path, out))
 
 
 def main():
